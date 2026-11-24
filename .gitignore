@@ -4,6 +4,7 @@ out/
 cdk.out/
 dist/
 coverage/
+.next/
 
 # Files
 *.log

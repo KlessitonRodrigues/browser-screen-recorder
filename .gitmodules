@@ -1,0 +1,3 @@
+[submodule "services/aws-nextjs-static-deploy"]
+	path = services/aws-nextjs-static-deploy
+	url = https://github.com/KlessitonRodrigues/aws-nextjs-static-deploy.git

@@ -152,43 +152,26 @@
 
       <text x="100" y="690" font-size="10.5" fill="#94A3B8">Applied with :root and body.dark — only the light theme is registered.</text>
 
-      <!-- Utility aliases from global.css -->
-      <text x="820" y="210" font-size="22" font-weight="700" fill="#0F172A">Utility Aliases</text>
-      <text x="820" y="236" font-size="10" fill="#64748B">global.css helper classes → daisyUI token classes</text>
+       <!-- Layout -->
+       <text x="820" y="210" font-size="22" font-weight="700" fill="#0F172A">Layout</text>
+       <text x="820" y="236" font-size="10" fill="#64748B">Layout and element spacing standards</text>
 
-      <text x="820" y="264" font-family="monospace" font-size="9.5" fill="#334155">.text-main → .text-primary</text>
-      <text x="820" y="285" font-family="monospace" font-size="9.5" fill="#334155">.text-fg1..4 → .text-base-content</text>
-      <text x="820" y="306" font-family="monospace" font-size="9.5" fill="#334155">.text-yellow → .text-warning</text>
-      <text x="820" y="327" font-family="monospace" font-size="9.5" fill="#334155">.text-red → .text-error</text>
-      <text x="820" y="348" font-family="monospace" font-size="9.5" fill="#334155">.text-green → .text-success</text>
-      <text x="820" y="369" font-family="monospace" font-size="9.5" fill="#334155">.text-blue → .text-primary</text>
-      <text x="820" y="390" font-family="monospace" font-size="9.5" fill="#334155">.text-white → .text-neutral-content</text>
-      <text x="820" y="411" font-family="monospace" font-size="9.5" fill="#334155">.text-black → .text-base-content</text>
-      <text x="820" y="432" font-family="monospace" font-size="9.5" fill="#334155">.bg-main → .bg-primary</text>
-      <text x="820" y="453" font-family="monospace" font-size="9.5" fill="#334155">.bg-bg1 → .bg-base-100</text>
-      <text x="820" y="474" font-family="monospace" font-size="9.5" fill="#334155">.bg-bg2 → .bg-base-200</text>
-      <text x="820" y="495" font-family="monospace" font-size="9.5" fill="#334155">.bg-bg3 → .bg-base-300</text>
-      <text x="820" y="516" font-family="monospace" font-size="9.5" fill="#334155">.bg-bg4 → .bg-neutral</text>
+       <text x="820" y="264" font-family="monospace" font-size="9.5" fill="#334155">Elements → .space-y-4</text>
+       <text x="820" y="285" font-family="monospace" font-size="9.5" fill="#334155">Sections → .space-y-16</text>
+       <text x="820" y="306" font-family="monospace" font-size="9.5" fill="#334155">Card Padding → .space-y-8</text>
 
-      <text x="1180" y="264" font-family="monospace" font-size="9.5" fill="#334155">.bg-yellow → .bg-warning</text>
-      <text x="1180" y="285" font-family="monospace" font-size="9.5" fill="#334155">.bg-red → .bg-error</text>
-      <text x="1180" y="306" font-family="monospace" font-size="9.5" fill="#334155">.bg-green → .bg-success</text>
-      <text x="1180" y="327" font-family="monospace" font-size="9.5" fill="#334155">.bg-blue → .bg-primary</text>
-      <text x="1180" y="348" font-family="monospace" font-size="9.5" fill="#334155">.bg-white → .bg-neutral-content</text>
-      <text x="1180" y="369" font-family="monospace" font-size="9.5" fill="#334155">.bg-black → .bg-base-content</text>
-      <text x="1180" y="390" font-family="monospace" font-size="9.5" fill="#334155">.hover:bg-bg* → .hover:bg-base-*</text>
-      <text x="1180" y="411" font-family="monospace" font-size="9.5" fill="#334155">.shadow-xs..xl → .shadow-*</text>
-      <text x="1180" y="432" font-family="monospace" font-size="9.5" fill="#334155">.text-divisor → .divider</text>
-      <text x="1180" y="453" font-family="monospace" font-size="9.5" fill="#334155">[data-loading] → .skeleton</text>
-      <text x="1180" y="474" font-family="monospace" font-size="9.5" fill="#334155">.line-* → decorative art</text>
-      <text x="1180" y="495" font-family="monospace" font-size="9.5" fill="#334155">.square-* → decorative art</text>
-      <text x="1180" y="516" font-family="monospace" font-size="9.5" fill="#334155">.slide-* / .hide-caret → custom / none</text>
+       <text x="820" y="327" font-family="monospace" font-size="9.5" fill="#334155">.shadow-xs..xl → .shadow-*</text>
+       <text x="820" y="348" font-family="monospace" font-size="9.5" fill="#334155">.text-divisor → .divider</text>
+       <text x="820" y="369" font-family="monospace" font-size="9.5" fill="#334155">[data-loading] → .skeleton</text>
+       <text x="820" y="390" font-family="monospace" font-size="9.5" fill="#334155">.line-* → decorative art</text>
+       <text x="820" y="411" font-family="monospace" font-size="9.5" fill="#334155">.square-* → decorative art</text>
+       <text x="820" y="432" font-family="monospace" font-size="9.5" fill="#334155">.slide-* / .hide-caret → custom / none</text>
 
-      <text x="820" y="548" font-size="11" font-weight="700" fill="#334155">Other helpers</text>
-      <text x="820" y="570" font-size="10" fill="#64748B">skeleton shimmer · slide-down / left / up · transition · decorative line and squircle art</text>
-      <text x="820" y="590" font-size="10" fill="#64748B">Prefer daisyUI first: .divider · .link · .skeleton · .animate-*</text>
+       <text x="820" y="453" font-family="monospace" font-size="9.5" fill="#334155">skeleton shimmer · slide-down / left / up · transition · decorative line and squircle art</text>
+       <text x="820" y="473" font-family="monospace" font-size="9.5" fill="#334155">Prefer daisyUI first: .divider · .link · .skeleton · .animate-*</text>
 
-      <line x1="100" y1="712" x2="1540" y2="712" stroke="#E2E8F0"/>
+       <line x1="100" y1="712" x2="1540" y2="712" stroke="#E2E8F0"/>
+
       <text x="100" y="748" font-size="22" font-weight="700" fill="#0F172A">daisyUI Components</text>
       <text x="1540" y="748" text-anchor="end" font-size="12" fill="#64748B">classes · variants · examples</text>
 

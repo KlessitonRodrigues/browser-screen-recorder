@@ -1,0 +1,207 @@
+<!-- 
+    Run "npm to-png" to update png files before and after changes
+    Look at ./<file-name>.png to verify changes
+    Any change must to follow the source of components and styles ./daisyui.png
+ -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="2770" viewBox="0 0 1700 2770">
+  <defs>
+    <linearGradient id="ctaGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#312E81"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1700" height="2770" fill="#FFFFFF"/>
+
+  <g font-family="Roboto, Helvetica, Arial, sans-serif">
+
+    <text x="40" y="62" font-size="14" font-weight="700" fill="#475569">02 · Landing Page</text>
+    <g transform="translate(0,50)">
+      <rect x="40" y="40" width="1600" height="2640" rx="24" fill="#F8FAFC" stroke="#E2E8F0"/>
+
+      <!-- Navigation -->
+      <rect x="100" y="68" width="38" height="38" rx="11" fill="#3b82f6"/>
+      <circle cx="119" cy="87" r="8" fill="#FFFFFF"/>
+      <text x="150" y="94" font-size="18" font-weight="700" fill="#0F172A">Screen Recorder</text>
+      <text x="990" y="93" font-size="14" fill="#475569">Features</text>
+      <text x="1095" y="93" font-size="14" fill="#475569">How it works</text>
+      <text x="1235" y="93" font-size="14" fill="#475569">FAQ</text>
+      <rect x="1320" y="65" width="180" height="44" rx="10" fill="#3b82f6"/>
+      <text x="1410" y="93" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">Install app</text>
+
+      <!-- Hero -->
+      <rect x="100" y="188" width="214" height="34" rx="17" fill="#EEF2FF"/>
+      <circle cx="120" cy="205" r="4" fill="#2e7d32"/>
+      <text x="134" y="210" font-size="13" font-weight="700" fill="#4338CA">Works 100% offline</text>
+
+      <text x="100" y="292" font-size="46" font-weight="700" fill="#0F172A">Record your screen.</text>
+      <text x="100" y="344" font-size="46" font-weight="700" fill="#4338CA">No internet required.</text>
+
+      <text x="100" y="394" font-size="17" fill="#475569">A simple browser screen recorder that keeps your</text>
+      <text x="100" y="420" font-size="17" fill="#475569">recordings private, on your device. Unlimited recording</text>
+      <text x="100" y="446" font-size="17" fill="#475569">time, pause when needed, and export as MP4 or GIF.</text>
+
+      <rect x="100" y="482" width="198" height="54" rx="12" fill="#3b82f6"/>
+      <text x="199" y="515" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">Start recording</text>
+
+      <rect x="316" y="482" width="198" height="54" rx="12" fill="#FFFFFF" stroke="#CBD5E1"/>
+      <text x="415" y="515" text-anchor="middle" font-size="15" font-weight="700" fill="#334155">Install as app</text>
+
+      <text x="100" y="574" font-size="13" fill="#64748B">Free, private and always available offline.</text>
+
+      <!-- Hero preview -->
+      <rect x="800" y="170" width="740" height="430" rx="18" fill="#FFFFFF" stroke="#E2E8F0"/>
+      <circle cx="828" cy="200" r="5" fill="#E2E8F0"/>
+      <circle cx="848" cy="200" r="5" fill="#E2E8F0"/>
+      <circle cx="868" cy="200" r="5" fill="#E2E8F0"/>
+      <text x="890" y="205" font-size="13" fill="#64748B">Recording preview</text>
+
+      <rect x="824" y="220" width="692" height="300" rx="12" fill="#0F172A"/>
+      <rect x="856" y="250" width="628" height="240" rx="10" fill="#1E293B"/>
+      <rect x="856" y="250" width="628" height="34" rx="10" fill="#334155"/>
+      <rect x="856" y="268" width="628" height="16" fill="#334155"/>
+      <circle cx="878" cy="267" r="4" fill="#64748B"/>
+      <circle cx="896" cy="267" r="4" fill="#64748B"/>
+      <circle cx="914" cy="267" r="4" fill="#64748B"/>
+
+      <rect x="872" y="300" width="150" height="170" rx="8" fill="#172033"/>
+      <rect x="888" y="316" width="118" height="10" rx="5" fill="#334155"/>
+      <rect x="888" y="338" width="118" height="10" rx="5" fill="#334155"/>
+      <rect x="888" y="360" width="118" height="10" rx="5" fill="#3b82f6"/>
+      <rect x="888" y="382" width="118" height="10" rx="5" fill="#334155"/>
+
+      <rect x="1042" y="302" width="300" height="14" rx="7" fill="#64748B"/>
+      <rect x="1042" y="328" width="410" height="9" rx="4" fill="#334155"/>
+      <rect x="1042" y="348" width="380" height="9" rx="4" fill="#334155"/>
+      <rect x="1042" y="368" width="360" height="9" rx="4" fill="#334155"/>
+      <rect x="1042" y="392" width="190" height="60" rx="8" fill="#3b82f6"/>
+      <rect x="1248" y="392" width="204" height="60" rx="8" fill="#2e7d32"/>
+
+      <rect x="930" y="448" width="480" height="48" rx="24" fill="#FFFFFF" stroke="#E2E8F0"/>
+      <circle cx="960" cy="472" r="8" fill="#c62828"/>
+      <text x="982" y="477" font-size="14" fill="#334155">Recording paused</text>
+      <text x="1356" y="477" font-size="14" font-weight="700" fill="#0F172A">12:48</text>
+
+      <!-- Features -->
+      <text x="820" y="760" text-anchor="middle" font-size="34" font-weight="700" fill="#0F172A">Everything you need to record</text>
+      <text x="820" y="793" text-anchor="middle" font-size="16" fill="#475569">No accounts. No uploads. Just press record and capture your screen.</text>
+
+      <!-- Feature card 1 -->
+      <rect x="100" y="844" width="460" height="200" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+      <rect x="302" y="876" width="56" height="56" rx="14" fill="#EEF2FF"/>
+      <circle cx="330" cy="904" r="13" stroke="#4338CA" stroke-width="2" fill="none"/>
+      <line x1="321" y1="895" x2="339" y2="913" stroke="#4338CA" stroke-width="2"/>
+      <text x="330" y="966" text-anchor="middle" font-size="18" font-weight="700" fill="#0F172A">Works offline</text>
+      <text x="330" y="996" text-anchor="middle" font-size="13" fill="#64748B">Record without internet. Your video</text>
+      <text x="330" y="1016" text-anchor="middle" font-size="13" fill="#64748B">never leaves your device.</text>
+
+      <!-- Feature card 2 -->
+      <rect x="590" y="844" width="460" height="200" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+      <rect x="792" y="876" width="56" height="56" rx="14" fill="#D1FAE5"/>
+      <line x1="820" y1="891" x2="820" y2="909" stroke="#047857" stroke-width="2"/>
+      <path d="M813 903 L820 910 L827 903" stroke="#047857" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <line x1="810" y1="916" x2="830" y2="916" stroke="#047857" stroke-width="2" stroke-linecap="round"/>
+      <text x="820" y="966" text-anchor="middle" font-size="18" font-weight="700" fill="#0F172A">Install as a web app</text>
+      <text x="820" y="996" text-anchor="middle" font-size="13" fill="#64748B">Add it to your home screen and</text>
+      <text x="820" y="1016" text-anchor="middle" font-size="13" fill="#64748B">launch it like any other app.</text>
+
+      <!-- Feature card 3 -->
+      <rect x="1080" y="844" width="460" height="200" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+      <rect x="1282" y="876" width="56" height="56" rx="14" fill="#FEF3C7"/>
+      <circle cx="1310" cy="904" r="13" stroke="#B45309" stroke-width="2" fill="none"/>
+      <line x1="1310" y1="904" x2="1310" y2="895" stroke="#B45309" stroke-width="2" stroke-linecap="round"/>
+      <line x1="1310" y1="904" x2="1318" y2="904" stroke="#B45309" stroke-width="2" stroke-linecap="round"/>
+      <text x="1310" y="966" text-anchor="middle" font-size="18" font-weight="700" fill="#0F172A">Unlimited recording time</text>
+      <text x="1310" y="996" text-anchor="middle" font-size="13" fill="#64748B">No time limits and no watermarks.</text>
+      <text x="1310" y="1016" text-anchor="middle" font-size="13" fill="#64748B">Record as long as you need.</text>
+
+      <!-- Feature card 4 -->
+      <rect x="100" y="1068" width="460" height="200" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+      <rect x="302" y="1100" width="56" height="56" rx="14" fill="#DBEAFE"/>
+      <polygon points="322,1118 322,1138 340,1128" fill="#1D4ED8"/>
+      <text x="330" y="1190" text-anchor="middle" font-size="18" font-weight="700" fill="#0F172A">Save as MP4 or GIF</text>
+      <text x="330" y="1220" text-anchor="middle" font-size="13" fill="#64748B">Export high-quality MP4 videos or</text>
+      <text x="330" y="1240" text-anchor="middle" font-size="13" fill="#64748B">lightweight GIFs in one click.</text>
+
+      <!-- Feature card 5 -->
+      <rect x="590" y="1068" width="460" height="200" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+      <rect x="792" y="1100" width="56" height="56" rx="14" fill="#FFE4E6"/>
+      <rect x="811" y="1116" width="7" height="24" rx="3" fill="#BE123C"/>
+      <rect x="822" y="1116" width="7" height="24" rx="3" fill="#BE123C"/>
+      <text x="820" y="1190" text-anchor="middle" font-size="18" font-weight="700" fill="#0F172A">Pause and resume</text>
+      <text x="820" y="1220" text-anchor="middle" font-size="13" fill="#64748B">Stop a recording and continue later</text>
+      <text x="820" y="1240" text-anchor="middle" font-size="13" fill="#64748B">without starting over.</text>
+
+      <!-- Feature card 6 -->
+      <rect x="1080" y="1068" width="460" height="200" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+      <rect x="1282" y="1100" width="56" height="56" rx="14" fill="#EEF2FF"/>
+      <path d="M1310 1113 L1324 1120 V1129 C1324 1138 1317 1144 1310 1146 C1303 1144 1296 1138 1296 1129 V1120 Z" stroke="#4338CA" stroke-width="2" fill="none" stroke-linejoin="round"/>
+      <text x="1310" y="1190" text-anchor="middle" font-size="18" font-weight="700" fill="#0F172A">Private by design</text>
+      <text x="1310" y="1220" text-anchor="middle" font-size="13" fill="#64748B">Everything stays in your browser. We</text>
+      <text x="1310" y="1240" text-anchor="middle" font-size="13" fill="#64748B">never see your recordings.</text>
+
+      <!-- How it works -->
+      <text x="820" y="1408" text-anchor="middle" font-size="30" font-weight="700" fill="#0F172A">Record in three simple steps</text>
+      <text x="820" y="1441" text-anchor="middle" font-size="15" fill="#475569">From opening the app to exporting your video in under a minute.</text>
+
+      <rect x="100" y="1492" width="460" height="176" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+      <circle cx="330" cy="1550" r="26" fill="#EEF2FF"/>
+      <text x="330" y="1557" text-anchor="middle" font-size="18" font-weight="700" fill="#4338CA">1</text>
+      <text x="330" y="1612" text-anchor="middle" font-size="18" font-weight="700" fill="#0F172A">Choose your screen</text>
+      <text x="330" y="1644" text-anchor="middle" font-size="14" fill="#64748B">Pick a tab, window or your entire screen.</text>
+
+      <rect x="590" y="1492" width="460" height="176" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+      <circle cx="820" cy="1550" r="26" fill="#EEF2FF"/>
+      <text x="820" y="1557" text-anchor="middle" font-size="18" font-weight="700" fill="#4338CA">2</text>
+      <text x="820" y="1612" text-anchor="middle" font-size="18" font-weight="700" fill="#0F172A">Record and pause</text>
+      <text x="820" y="1644" text-anchor="middle" font-size="14" fill="#64748B">Start, pause when needed and resume anytime.</text>
+
+      <rect x="1080" y="1492" width="460" height="176" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+      <circle cx="1310" cy="1550" r="26" fill="#EEF2FF"/>
+      <text x="1310" y="1557" text-anchor="middle" font-size="18" font-weight="700" fill="#4338CA">3</text>
+      <text x="1310" y="1612" text-anchor="middle" font-size="18" font-weight="700" fill="#0F172A">Save and share</text>
+      <text x="1310" y="1644" text-anchor="middle" font-size="14" fill="#64748B">Export as MP4 or GIF directly to your device.</text>
+
+      <!-- Formats -->
+      <text x="820" y="1808" text-anchor="middle" font-size="30" font-weight="700" fill="#0F172A">Export in the format you need</text>
+      <text x="820" y="1841" text-anchor="middle" font-size="15" fill="#475569">Share lightweight GIFs or full-quality MP4 videos.</text>
+
+      <rect x="100" y="1892" width="700" height="176" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+      <rect x="422" y="1924" width="56" height="56" rx="14" fill="#EEF2FF"/>
+      <polygon points="440,1938 440,1966 460,1952" fill="#4338CA"/>
+      <text x="450" y="2014" text-anchor="middle" font-size="22" font-weight="700" fill="#0F172A">MP4</text>
+      <text x="450" y="2046" text-anchor="middle" font-size="14" fill="#64748B">High-quality video for presentations, tutorials and sharing.</text>
+
+      <rect x="840" y="1892" width="700" height="176" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+      <rect x="1162" y="1924" width="56" height="56" rx="14" fill="#D1FAE5"/>
+      <text x="1190" y="1957" text-anchor="middle" font-size="14" font-weight="700" fill="#047857">GIF</text>
+      <text x="1190" y="2014" text-anchor="middle" font-size="22" font-weight="700" fill="#0F172A">GIF</text>
+      <text x="1190" y="2046" text-anchor="middle" font-size="14" fill="#64748B">Short, looping clips perfect for messages and documentation.</text>
+
+      <!-- CTA -->
+      <rect x="100" y="2208" width="1440" height="220" rx="22" fill="url(#ctaGradient)"/>
+      <text x="820" y="2296" text-anchor="middle" font-size="32" font-weight="700" fill="#FFFFFF">Ready to record?</text>
+      <text x="820" y="2330" text-anchor="middle" font-size="16" fill="#E0E7FF">Open the recorder in your browser and start capturing your screen in seconds.</text>
+      <rect x="695" y="2356" width="250" height="48" rx="10" fill="#FFFFFF"/>
+      <text x="820" y="2386" text-anchor="middle" font-size="15" font-weight="700" fill="#4338CA">Open recorder</text>
+
+      <!-- Footer -->
+      <line x1="100" y1="2528" x2="1540" y2="2528" stroke="#E2E8F0"/>
+      <text x="100" y="2572" font-size="16" font-weight="700" fill="#0F172A">Screen Recorder</text>
+      <text x="100" y="2596" font-size="13" fill="#64748B">A simple, private screen recorder that works offline.</text>
+      <text x="100" y="2620" font-size="12" fill="#94A3B8">© 2026 Screen Recorder. All rights reserved.</text>
+
+      <text x="980" y="2564" font-size="13" font-weight="700" fill="#0F172A">Product</text>
+      <text x="980" y="2588" font-size="13" fill="#64748B">Features</text>
+      <text x="980" y="2610" font-size="13" fill="#64748B">How it works</text>
+
+      <text x="1180" y="2564" font-size="13" font-weight="700" fill="#0F172A">Resources</text>
+      <text x="1180" y="2588" font-size="13" fill="#64748B">Installation</text>
+      <text x="1180" y="2610" font-size="13" fill="#64748B">FAQ</text>
+
+      <text x="1380" y="2564" font-size="13" font-weight="700" fill="#0F172A">Legal</text>
+      <text x="1380" y="2588" font-size="13" fill="#64748B">Privacy</text>
+      <text x="1380" y="2610" font-size="13" fill="#64748B">Terms</text>
+    </g>
+  </g>
+</svg>

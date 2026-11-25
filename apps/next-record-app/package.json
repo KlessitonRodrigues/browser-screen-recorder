@@ -8,7 +8,8 @@
     "build": "next build",
     "postbuild": "ts-node lib/utils/compressImages.ts",
     "start": "next start -p 3001",
-    "lint": "eslint"
+    "lint": "eslint",
+    "design": "node design/to-png.mjs"
   },
   "dependencies": {
     "next": "16.1.6",

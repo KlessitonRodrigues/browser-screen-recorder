@@ -19,6 +19,9 @@
 
 - Use src/components/common for commom features
 - Use src/components/<products> for section related features
+- Use design/daisyui.png to check the page and components style
+- Use design/<page>-page.png to check page style
+- Use "yarn to-png" to update design png files
 
 ### AWS
 

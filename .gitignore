@@ -10,4 +10,4 @@ coverage/
 # Files
 *.log
 *.env
-
+**/design/*.png

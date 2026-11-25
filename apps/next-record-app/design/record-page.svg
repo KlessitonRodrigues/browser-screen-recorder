@@ -1,0 +1,164 @@
+<!-- 
+    Run "npm to-png" to update png files before and after changes
+    Look at ./<file-name>.png to verify changes
+    Any change must to follow the source of components and styles ./daisyui.png
+ -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="2770" viewBox="0 0 1700 2770">
+  <defs>
+    <linearGradient id="ctaGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#312E81"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1700" height="2770" fill="#ffffff"/>
+
+  <g font-family="Roboto, Helvetica, Arial, sans-serif">
+
+    <text x="40" y="62" font-size="14" font-weight="700" fill="#475569">03 · Screen Recorder App</text>
+    <g transform="translate(0,50)">
+      <rect x="40" y="40" width="1600" height="1260" rx="24" fill="#f5f5f5" stroke="#e5e7eb"/>
+
+      <text x="100" y="112" font-size="38" font-weight="700" fill="#1f2937">Screen Recorder App</text>
+      <text x="100" y="144" font-size="16" fill="#64748B">The in-browser recording interface</text>
+      <line x1="100" y1="165" x2="1580" y2="165" stroke="#e5e7eb"/>
+
+      <!-- App window -->
+      <rect x="100" y="200" width="1480" height="1040" rx="20" fill="#ffffff" stroke="#e5e7eb"/>
+      <line x1="100" y1="272" x2="1580" y2="272" stroke="#e5e7eb"/>
+
+      <!-- App top bar -->
+      <rect x="124" y="218" width="32" height="32" rx="9" fill="#3b82f6"/>
+      <circle cx="140" cy="234" r="7" fill="#ffffff"/>
+      <text x="168" y="240" font-size="16" font-weight="700" fill="#1f2937">Screen Recorder</text>
+
+      <rect x="1060" y="220" width="150" height="28" rx="14" fill="#D1FAE5"/>
+      <circle cx="1078" cy="234" r="4" fill="#2e7d32"/>
+      <text x="1090" y="239" font-size="12" font-weight="700" fill="#047857">Offline ready</text>
+
+      <circle cx="1328" cy="234" r="13" stroke="#94A3B8" stroke-width="2" fill="none"/>
+      <circle cx="1328" cy="234" r="4" fill="#94A3B8"/>
+
+      <circle cx="1378" cy="234" r="13" stroke="#94A3B8" stroke-width="2" fill="none"/>
+      <text x="1378" y="239" text-anchor="middle" font-size="13" font-weight="700" fill="#64748B">?</text>
+
+      <!-- Language selector -->
+      <rect x="1438" y="218" width="58" height="32" rx="10" fill="#ffffff" stroke="#e5e7eb"/>
+      <text x="1467" y="239" text-anchor="middle" font-size="12" font-weight="700" fill="#475569">EN</text>
+
+      <!-- Theme toggle -->
+      <rect x="1508" y="218" width="48" height="32" rx="10" fill="#ffffff" stroke="#e5e7eb"/>
+      <circle cx="1532" cy="234" r="8" fill="#475569"/>
+      <circle cx="1536" cy="230" r="7" fill="#ffffff"/>
+
+      <!-- Preview -->
+      <rect x="124" y="296" width="980" height="672" rx="16" fill="#1f2937"/>
+
+      <rect x="156" y="328" width="916" height="608" rx="12" fill="#1E293B"/>
+      <rect x="156" y="328" width="916" height="40" rx="12" fill="#334155"/>
+      <rect x="156" y="348" width="916" height="20" fill="#334155"/>
+      <circle cx="180" cy="348" r="4" fill="#64748B"/>
+      <circle cx="200" cy="348" r="4" fill="#64748B"/>
+      <circle cx="220" cy="348" r="4" fill="#64748B"/>
+      <rect x="250" y="338" width="480" height="20" rx="10" fill="#1E293B"/>
+      <text x="266" y="352" font-size="10" fill="#94A3B8">screen-recorder.app</text>
+
+      <circle cx="1020" cy="348" r="6" fill="#c62828"/>
+      <text x="1034" y="352" font-size="11" font-weight="700" fill="#c62828">REC</text>
+
+      <!-- Fake page content -->
+      <rect x="180" y="388" width="200" height="524" rx="8" fill="#172033"/>
+      <circle cx="204" cy="416" r="10" fill="#3b82f6"/>
+      <rect x="224" y="410" width="100" height="10" rx="5" fill="#334155"/>
+      <rect x="196" y="450" width="168" height="10" rx="5" fill="#3b82f6"/>
+      <rect x="196" y="474" width="140" height="10" rx="5" fill="#334155"/>
+      <rect x="196" y="498" width="160" height="10" rx="5" fill="#334155"/>
+      <rect x="196" y="522" width="120" height="10" rx="5" fill="#334155"/>
+      <rect x="196" y="546" width="150" height="10" rx="5" fill="#334155"/>
+
+      <rect x="404" y="396" width="360" height="16" rx="8" fill="#64748B"/>
+      <rect x="404" y="426" width="620" height="10" rx="5" fill="#334155"/>
+      <rect x="404" y="446" width="560" height="10" rx="5" fill="#334155"/>
+      <rect x="404" y="466" width="590" height="10" rx="5" fill="#334155"/>
+
+      <rect x="404" y="500" width="620" height="200" rx="10" fill="#172033"/>
+      <rect x="424" y="520" width="280" height="12" rx="6" fill="#3b82f6"/>
+      <rect x="424" y="548" width="560" height="10" rx="5" fill="#334155"/>
+      <rect x="424" y="570" width="520" height="10" rx="5" fill="#334155"/>
+      <rect x="424" y="592" width="540" height="10" rx="5" fill="#334155"/>
+      <rect x="424" y="628" width="120" height="44" rx="8" fill="#3b82f6"/>
+      <rect x="560" y="628" width="120" height="44" rx="8" fill="#334155"/>
+
+      <rect x="404" y="724" width="300" height="160" rx="10" fill="#172033"/>
+      <rect x="724" y="724" width="300" height="160" rx="10" fill="#172033"/>
+
+      <!-- Floating recording badges -->
+      <rect x="148" y="884" width="196" height="44" rx="22" fill="#1f2937" stroke="#334155"/>
+      <circle cx="172" cy="906" r="6" fill="#c62828"/>
+      <text x="188" y="911" font-size="14" font-weight="700" fill="#ffffff">12:48</text>
+
+      <rect x="360" y="884" width="170" height="44" rx="22" fill="#ffffff"/>
+      <circle cx="384" cy="906" r="6" fill="#ca8a04"/>
+      <text x="400" y="911" font-size="13" font-weight="700" fill="#334155">Paused</text>
+
+      <!-- Right panel -->
+      <rect x="1124" y="296" width="432" height="672" rx="16" fill="#f5f5f5" stroke="#e5e7eb"/>
+      <text x="1152" y="336" font-size="18" font-weight="700" fill="#1f2937">Recording setup</text>
+
+      <text x="1152" y="376" font-size="14" fill="#334155">Microphone</text>
+      <rect x="1460" y="358" width="52" height="28" rx="14" fill="#2e7d32"/>
+      <circle cx="1498" cy="372" r="11" fill="#ffffff"/>
+
+      <text x="1152" y="424" font-size="14" fill="#334155">System audio</text>
+      <rect x="1460" y="406" width="52" height="28" rx="14" fill="#CBD5E1"/>
+      <circle cx="1474" cy="420" r="11" fill="#ffffff"/>
+
+      <text x="1152" y="464" font-size="11" font-weight="700" fill="#64748B">SETTINGS</text>
+      <text x="1152" y="484" font-size="14" fill="#334155">FPS</text>
+      <text x="1528" y="484" text-anchor="end" font-size="14" fill="#1f2937">60</text>
+      <text x="1152" y="504" font-size="14" fill="#334155">Resolution</text>
+      <text x="1528" y="504" text-anchor="end" font-size="14" fill="#1f2937">1080p</text>
+      <text x="1152" y="524" font-size="14" fill="#334155">MP4 size</text>
+      <text x="1528" y="524" text-anchor="end" font-size="14" fill="#1f2937">12.4 MB</text>
+      <text x="1152" y="544" font-size="14" fill="#334155">Time</text>
+      <text x="1528" y="544" text-anchor="end" font-size="14" fill="#1f2937">12:48</text>
+
+      <line x1="1152" y1="574" x2="1528" y2="574" stroke="#e5e7eb"/>
+
+      <rect x="1152" y="614" width="376" height="54" rx="12" fill="#3b82f6"/>
+      <polygon points="1176,633 1176,651 1190,642" fill="#ffffff"/>
+      <text x="1204" y="648" font-size="15" font-weight="700" fill="#ffffff">Resume recording</text>
+
+      <rect x="1152" y="684" width="182" height="50" rx="10" fill="#ffffff" stroke="#CBD5E1"/>
+      <text x="1243" y="715" text-anchor="middle" font-size="14" font-weight="700" fill="#334155">Stop &amp; save</text>
+
+      <rect x="1346" y="684" width="182" height="50" rx="10" fill="#FFE4E6"/>
+      <text x="1437" y="715" text-anchor="middle" font-size="14" font-weight="700" fill="#BE123C">Cancel</text>
+
+
+      <!-- Timeline / export strip -->
+      <rect x="124" y="992" width="1432" height="224" rx="16" fill="#f5f5f5" stroke="#e5e7eb"/>
+      <text x="156" y="1030" font-size="15" font-weight="700" fill="#1f2937">Recording timeline</text>
+      <text x="1524" y="1030" text-anchor="end" font-size="12" fill="#64748B">Auto-saved locally</text>
+
+      <rect x="156" y="1052" width="1368" height="12" rx="6" fill="#e5e7eb"/>
+      <rect x="156" y="1052" width="700" height="12" rx="6" fill="#3b82f6"/>
+      <circle cx="856" cy="1058" r="9" fill="#3b82f6" stroke="#ffffff" stroke-width="2"/>
+
+      <text x="156" y="1086" font-size="11" fill="#64748B">00:00</text>
+      <text x="856" y="1086" text-anchor="middle" font-size="11" font-weight="700" fill="#4338CA">12:48</text>
+      <text x="1524" y="1086" text-anchor="end" font-size="11" fill="#64748B">24:00</text>
+
+      <line x1="156" y1="1106" x2="1524" y2="1106" stroke="#e5e7eb"/>
+
+      <text x="156" y="1142" font-size="14" font-weight="700" fill="#1f2937">Your recording never leaves this device</text>
+      <text x="156" y="1164" font-size="12" fill="#64748B">Export when you are ready — no uploads, no accounts.</text>
+
+      <rect x="1180" y="1128" width="160" height="52" rx="10" fill="#3b82f6"/>
+      <text x="1260" y="1160" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">Save MP4</text>
+
+      <rect x="1354" y="1128" width="170" height="52" rx="10" fill="#ffffff" stroke="#CBD5E1"/>
+      <text x="1439" y="1160" text-anchor="middle" font-size="14" font-weight="700" fill="#334155">Save GIF</text>
+    </g>
+  </g>
+</svg>

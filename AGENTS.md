@@ -4,6 +4,7 @@
 - Keep agents.md and readme.md to update on change project structure
 - Commit small changes using "feat/update/fix/refactor/remove: <short_description>"
 - Push commits is always manual
+- Use short answers to reduce token usage
 
 ### NodeJS
 
@@ -33,6 +34,8 @@
 ├── README.md                  # Project README (submodule instructions)
 ├── AGENTS.md                  # This file
 ├── design.svg                 # Design System
+├── scripts/
+│   └── scripts.design-to-png.mjs  # Renders hooked SVG pages to PNG with design system
 ├── package.json               # Root package manifest
 ├── tsconfig.json              # TypeScript configuration
 ├── .prettierrc                # Prettier configuration

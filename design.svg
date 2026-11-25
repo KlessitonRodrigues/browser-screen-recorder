@@ -1,30 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="5000" height="2770" viewBox="0 0 5000 2770">
-  <!--
-    DESIGN SPECIFICATION · Screen Recorder
-    ─────────────────────────────────────────────────────────────
-    Canvas: three artboards side by side (Design System, Landing Page, App).
-    Each artboard has a numbered page title above it.
-
-    Landing page cards:
-    • Fixed card padding: 32px (space-8) on every card
-    • Icon and text horizontally centered inside each card
-    • Card radius: 16px (radius-lg)
-    • Icon container: 56 × 56, radius 14px
-    • Icon → title gap: 20px · title → body gap: 12px
-    • Body copy: 13–14px centered, 20px line height
-
-    Section rhythm:
-    • Major section spacing: 140px
-    • Hero → features spacing: 160px
-    • Card grid gap: 30px
-
-    App page top bar:
-    • No account/avatar icon
-    • Theme toggle and language selector at the right edge
-  -->
   <defs>
     <linearGradient id="ctaGradient" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#4F46E5"/>
+      <stop stop-color="#3b82f6"/>
       <stop offset="1" stop-color="#312E81"/>
     </linearGradient>
   </defs>
@@ -33,392 +10,766 @@
 
   <g font-family="Roboto, Helvetica, Arial, sans-serif">
 
+    <!-- script-hook: design-page -->
     <!-- ==================== PAGE 01 · DESIGN SYSTEM ==================== -->
     <text x="40" y="62" font-size="14" font-weight="700" fill="#475569">01 · Design System</text>
     <g transform="translate(0,50)">
-      <rect x="40" y="40" width="1600" height="1260" rx="24" fill="#FFFFFF" stroke="#E2E8F0"/>
+      <rect x="40" y="40" width="1600" height="2640" rx="24" fill="#FFFFFF" stroke="#E2E8F0"/>
 
       <text x="100" y="112" font-size="38" font-weight="700" fill="#0F172A">Design System</text>
-      <text x="100" y="144" font-size="16" fill="#64748B">Colors, spacing and visual tokens for Screen Recorder</text>
+      <text x="100" y="144" font-size="16" fill="#64748B">daisyUI 5 components, theme tokens and class aliases for Screen Recorder</text>
       <line x1="100" y1="165" x2="1540" y2="165" stroke="#E2E8F0"/>
 
-      <text x="100" y="204" font-size="22" font-weight="700" fill="#0F172A">Color Palette</text>
+      <!-- Theme tokens from global.css -->
+      <text x="100" y="210" font-size="22" font-weight="700" fill="#0F172A">Theme Tokens</text>
+      <text x="780" y="210" text-anchor="end" font-size="12" fill="#64748B">light · default + dark override</text>
+      <text x="100" y="236" font-size="10" font-weight="700" fill="#64748B">TOKEN</text>
+      <text x="300" y="236" font-size="10" font-weight="700" fill="#64748B">LIGHT</text>
+      <text x="500" y="236" font-size="10" font-weight="700" fill="#64748B">DARK</text>
 
-      <!-- Primary -->
-      <text x="100" y="263" font-size="16" font-weight="700" fill="#0F172A">Primary</text>
-      <g>
-        <rect x="280" y="215" width="120" height="84" rx="10" fill="#EEF2FF" stroke="#E0E7FF"/>
-        <text x="294" y="249" font-size="13" font-weight="700" fill="#312E81">Indigo 50</text>
-        <text x="294" y="271" font-size="11" fill="#4338CA">#EEF2FF</text>
+      <text x="100" y="264" font-size="10.5" fill="#334155">base-100</text>
+      <rect x="300" y="253" width="14" height="14" rx="3" fill="#ffffff" stroke="#E2E8F0"/>
+      <text x="322" y="264" font-family="monospace" font-size="9.5" fill="#64748B">#ffffff</text>
+      <rect x="500" y="253" width="14" height="14" rx="3" fill="#000000" stroke="#E2E8F0"/>
+      <text x="522" y="264" font-family="monospace" font-size="9.5" fill="#64748B">#000000</text>
+
+      <text x="100" y="285" font-size="10.5" fill="#334155">base-200</text>
+      <rect x="300" y="274" width="14" height="14" rx="3" fill="#f5f5f5" stroke="#E2E8F0"/>
+      <text x="322" y="285" font-family="monospace" font-size="9.5" fill="#64748B">#f5f5f5</text>
+      <rect x="500" y="274" width="14" height="14" rx="3" fill="#22272b" stroke="#E2E8F0"/>
+      <text x="522" y="285" font-family="monospace" font-size="9.5" fill="#64748B">#22272b</text>
+
+      <text x="100" y="306" font-size="10.5" fill="#334155">base-300</text>
+      <rect x="300" y="295" width="14" height="14" rx="3" fill="#e5e7eb" stroke="#E2E8F0"/>
+      <text x="322" y="306" font-family="monospace" font-size="9.5" fill="#64748B">#e5e7eb</text>
+      <rect x="500" y="295" width="14" height="14" rx="3" fill="#2c333a" stroke="#E2E8F0"/>
+      <text x="522" y="306" font-family="monospace" font-size="9.5" fill="#64748B">#2c333a</text>
+
+      <text x="100" y="327" font-size="10.5" fill="#334155">base-content</text>
+      <rect x="300" y="316" width="14" height="14" rx="3" fill="#1f2937" stroke="#E2E8F0"/>
+      <text x="322" y="327" font-family="monospace" font-size="9.5" fill="#64748B">#1f2937</text>
+      <rect x="500" y="316" width="14" height="14" rx="3" fill="#f9fafb" stroke="#E2E8F0"/>
+      <text x="522" y="327" font-family="monospace" font-size="9.5" fill="#64748B">#f9fafb</text>
+
+      <text x="100" y="348" font-size="10.5" fill="#334155">primary</text>
+      <rect x="300" y="337" width="14" height="14" rx="3" fill="#3b82f6" stroke="#E2E8F0"/>
+      <text x="322" y="348" font-family="monospace" font-size="9.5" fill="#64748B">#3b82f6</text>
+      <rect x="500" y="337" width="14" height="14" rx="3" fill="#3b82f6" stroke="#E2E8F0"/>
+      <text x="522" y="348" font-family="monospace" font-size="9.5" fill="#64748B">#3b82f6</text>
+
+      <text x="100" y="369" font-size="10.5" fill="#334155">primary-content</text>
+      <rect x="300" y="358" width="14" height="14" rx="3" fill="#ffffff" stroke="#E2E8F0"/>
+      <text x="322" y="369" font-family="monospace" font-size="9.5" fill="#64748B">#ffffff</text>
+      <rect x="500" y="358" width="14" height="14" rx="3" fill="#ffffff" stroke="#E2E8F0"/>
+      <text x="522" y="369" font-family="monospace" font-size="9.5" fill="#64748B">#ffffff</text>
+
+      <text x="100" y="390" font-size="10.5" fill="#334155">secondary</text>
+      <rect x="300" y="379" width="14" height="14" rx="3" fill="#1565c0" stroke="#E2E8F0"/>
+      <text x="322" y="390" font-family="monospace" font-size="9.5" fill="#64748B">#1565c0</text>
+      <rect x="500" y="379" width="14" height="14" rx="3" fill="#1565c0" stroke="#E2E8F0"/>
+      <text x="522" y="390" font-family="monospace" font-size="9.5" fill="#64748B">#1565c0</text>
+
+      <text x="100" y="411" font-size="10.5" fill="#334155">secondary-content</text>
+      <rect x="300" y="400" width="14" height="14" rx="3" fill="#f9fafb" stroke="#E2E8F0"/>
+      <text x="322" y="411" font-family="monospace" font-size="9.5" fill="#64748B">#f9fafb</text>
+      <rect x="500" y="400" width="14" height="14" rx="3" fill="#f9fafb" stroke="#E2E8F0"/>
+      <text x="522" y="411" font-family="monospace" font-size="9.5" fill="#64748B">#f9fafb</text>
+
+      <text x="100" y="432" font-size="10.5" fill="#334155">accent</text>
+      <rect x="300" y="421" width="14" height="14" rx="3" fill="#ffffff" stroke="#E2E8F0"/>
+      <text x="322" y="432" font-family="monospace" font-size="9.5" fill="#64748B">#ffffff</text>
+      <rect x="500" y="421" width="14" height="14" rx="3" fill="#000000" stroke="#E2E8F0"/>
+      <text x="522" y="432" font-family="monospace" font-size="9.5" fill="#64748B">#000000</text>
+
+      <text x="100" y="453" font-size="10.5" fill="#334155">accent-content</text>
+      <rect x="300" y="442" width="14" height="14" rx="3" fill="#1f2937" stroke="#E2E8F0"/>
+      <text x="322" y="453" font-family="monospace" font-size="9.5" fill="#64748B">#1f2937</text>
+      <rect x="500" y="442" width="14" height="14" rx="3" fill="#f9fafb" stroke="#E2E8F0"/>
+      <text x="522" y="453" font-family="monospace" font-size="9.5" fill="#64748B">#f9fafb</text>
+
+      <text x="100" y="474" font-size="10.5" fill="#334155">neutral</text>
+      <rect x="300" y="463" width="14" height="14" rx="3" fill="#ffffff" stroke="#E2E8F0"/>
+      <text x="322" y="474" font-family="monospace" font-size="9.5" fill="#64748B">#ffffff</text>
+      <rect x="500" y="463" width="14" height="14" rx="3" fill="#000000" stroke="#E2E8F0"/>
+      <text x="522" y="474" font-family="monospace" font-size="9.5" fill="#64748B">#000000</text>
+
+      <text x="100" y="495" font-size="10.5" fill="#334155">neutral-content</text>
+      <rect x="300" y="484" width="14" height="14" rx="3" fill="#1f2937" stroke="#E2E8F0"/>
+      <text x="322" y="495" font-family="monospace" font-size="9.5" fill="#64748B">#1f2937</text>
+      <rect x="500" y="484" width="14" height="14" rx="3" fill="#f9fafb" stroke="#E2E8F0"/>
+      <text x="522" y="495" font-family="monospace" font-size="9.5" fill="#64748B">#f9fafb</text>
+
+      <text x="100" y="516" font-size="10.5" fill="#334155">info</text>
+      <rect x="300" y="505" width="14" height="14" rx="3" fill="#1565c0" stroke="#E2E8F0"/>
+      <text x="322" y="516" font-family="monospace" font-size="9.5" fill="#64748B">#1565c0</text>
+      <rect x="500" y="505" width="14" height="14" rx="3" fill="#1565c0" stroke="#E2E8F0"/>
+      <text x="522" y="516" font-family="monospace" font-size="9.5" fill="#64748B">#1565c0</text>
+
+      <text x="100" y="537" font-size="10.5" fill="#334155">info-content</text>
+      <rect x="300" y="526" width="14" height="14" rx="3" fill="#f9fafb" stroke="#E2E8F0"/>
+      <text x="322" y="537" font-family="monospace" font-size="9.5" fill="#64748B">#f9fafb</text>
+      <rect x="500" y="526" width="14" height="14" rx="3" fill="#f9fafb" stroke="#E2E8F0"/>
+      <text x="522" y="537" font-family="monospace" font-size="9.5" fill="#64748B">#f9fafb</text>
+
+      <text x="100" y="558" font-size="10.5" fill="#334155">success</text>
+      <rect x="300" y="547" width="14" height="14" rx="3" fill="#2e7d32" stroke="#E2E8F0"/>
+      <text x="322" y="558" font-family="monospace" font-size="9.5" fill="#64748B">#2e7d32</text>
+      <rect x="500" y="547" width="14" height="14" rx="3" fill="#2e7d32" stroke="#E2E8F0"/>
+      <text x="522" y="558" font-family="monospace" font-size="9.5" fill="#64748B">#2e7d32</text>
+
+      <text x="100" y="579" font-size="10.5" fill="#334155">success-content</text>
+      <rect x="300" y="568" width="14" height="14" rx="3" fill="#f9fafb" stroke="#E2E8F0"/>
+      <text x="322" y="579" font-family="monospace" font-size="9.5" fill="#64748B">#f9fafb</text>
+      <rect x="500" y="568" width="14" height="14" rx="3" fill="#f9fafb" stroke="#E2E8F0"/>
+      <text x="522" y="579" font-family="monospace" font-size="9.5" fill="#64748B">#f9fafb</text>
+
+      <text x="100" y="600" font-size="10.5" fill="#334155">warning</text>
+      <rect x="300" y="589" width="14" height="14" rx="3" fill="#ca8a04" stroke="#E2E8F0"/>
+      <text x="322" y="600" font-family="monospace" font-size="9.5" fill="#64748B">#ca8a04</text>
+      <rect x="500" y="589" width="14" height="14" rx="3" fill="#ca8a04" stroke="#E2E8F0"/>
+      <text x="522" y="600" font-family="monospace" font-size="9.5" fill="#64748B">#ca8a04</text>
+
+      <text x="100" y="621" font-size="10.5" fill="#334155">warning-content</text>
+      <rect x="300" y="610" width="14" height="14" rx="3" fill="#f9fafb" stroke="#E2E8F0"/>
+      <text x="322" y="621" font-family="monospace" font-size="9.5" fill="#64748B">#f9fafb</text>
+      <rect x="500" y="610" width="14" height="14" rx="3" fill="#f9fafb" stroke="#E2E8F0"/>
+      <text x="522" y="621" font-family="monospace" font-size="9.5" fill="#64748B">#f9fafb</text>
+
+      <text x="100" y="642" font-size="10.5" fill="#334155">error</text>
+      <rect x="300" y="631" width="14" height="14" rx="3" fill="#c62828" stroke="#E2E8F0"/>
+      <text x="322" y="642" font-family="monospace" font-size="9.5" fill="#64748B">#c62828</text>
+      <rect x="500" y="631" width="14" height="14" rx="3" fill="#c62828" stroke="#E2E8F0"/>
+      <text x="522" y="642" font-family="monospace" font-size="9.5" fill="#64748B">#c62828</text>
+
+      <text x="100" y="663" font-size="10.5" fill="#334155">error-content</text>
+      <rect x="300" y="652" width="14" height="14" rx="3" fill="#f9fafb" stroke="#E2E8F0"/>
+      <text x="322" y="663" font-family="monospace" font-size="9.5" fill="#64748B">#f9fafb</text>
+      <rect x="500" y="652" width="14" height="14" rx="3" fill="#f9fafb" stroke="#E2E8F0"/>
+      <text x="522" y="663" font-family="monospace" font-size="9.5" fill="#64748B">#f9fafb</text>
+
+      <text x="100" y="690" font-size="10.5" fill="#94A3B8">Applied with :root and body.dark — only the light theme is registered.</text>
+
+      <!-- Utility aliases from global.css -->
+      <text x="820" y="210" font-size="22" font-weight="700" fill="#0F172A">Utility Aliases</text>
+      <text x="820" y="236" font-size="10" fill="#64748B">global.css helper classes → daisyUI token classes</text>
+
+      <text x="820" y="264" font-family="monospace" font-size="9.5" fill="#334155">.text-main → .text-primary</text>
+      <text x="820" y="285" font-family="monospace" font-size="9.5" fill="#334155">.text-fg1..4 → .text-base-content</text>
+      <text x="820" y="306" font-family="monospace" font-size="9.5" fill="#334155">.text-yellow → .text-warning</text>
+      <text x="820" y="327" font-family="monospace" font-size="9.5" fill="#334155">.text-red → .text-error</text>
+      <text x="820" y="348" font-family="monospace" font-size="9.5" fill="#334155">.text-green → .text-success</text>
+      <text x="820" y="369" font-family="monospace" font-size="9.5" fill="#334155">.text-blue → .text-primary</text>
+      <text x="820" y="390" font-family="monospace" font-size="9.5" fill="#334155">.text-white → .text-neutral-content</text>
+      <text x="820" y="411" font-family="monospace" font-size="9.5" fill="#334155">.text-black → .text-base-content</text>
+      <text x="820" y="432" font-family="monospace" font-size="9.5" fill="#334155">.bg-main → .bg-primary</text>
+      <text x="820" y="453" font-family="monospace" font-size="9.5" fill="#334155">.bg-bg1 → .bg-base-100</text>
+      <text x="820" y="474" font-family="monospace" font-size="9.5" fill="#334155">.bg-bg2 → .bg-base-200</text>
+      <text x="820" y="495" font-family="monospace" font-size="9.5" fill="#334155">.bg-bg3 → .bg-base-300</text>
+      <text x="820" y="516" font-family="monospace" font-size="9.5" fill="#334155">.bg-bg4 → .bg-neutral</text>
+
+      <text x="1180" y="264" font-family="monospace" font-size="9.5" fill="#334155">.bg-yellow → .bg-warning</text>
+      <text x="1180" y="285" font-family="monospace" font-size="9.5" fill="#334155">.bg-red → .bg-error</text>
+      <text x="1180" y="306" font-family="monospace" font-size="9.5" fill="#334155">.bg-green → .bg-success</text>
+      <text x="1180" y="327" font-family="monospace" font-size="9.5" fill="#334155">.bg-blue → .bg-primary</text>
+      <text x="1180" y="348" font-family="monospace" font-size="9.5" fill="#334155">.bg-white → .bg-neutral-content</text>
+      <text x="1180" y="369" font-family="monospace" font-size="9.5" fill="#334155">.bg-black → .bg-base-content</text>
+      <text x="1180" y="390" font-family="monospace" font-size="9.5" fill="#334155">.hover:bg-bg* → .hover:bg-base-*</text>
+      <text x="1180" y="411" font-family="monospace" font-size="9.5" fill="#334155">.shadow-xs..xl → .shadow-*</text>
+      <text x="1180" y="432" font-family="monospace" font-size="9.5" fill="#334155">.text-divisor → .divider</text>
+      <text x="1180" y="453" font-family="monospace" font-size="9.5" fill="#334155">[data-loading] → .skeleton</text>
+      <text x="1180" y="474" font-family="monospace" font-size="9.5" fill="#334155">.line-* → decorative art</text>
+      <text x="1180" y="495" font-family="monospace" font-size="9.5" fill="#334155">.square-* → decorative art</text>
+      <text x="1180" y="516" font-family="monospace" font-size="9.5" fill="#334155">.slide-* / .hide-caret → custom / none</text>
+
+      <text x="820" y="548" font-size="11" font-weight="700" fill="#334155">Other helpers</text>
+      <text x="820" y="570" font-size="10" fill="#64748B">skeleton shimmer · slide-down / left / up · transition · decorative line and squircle art</text>
+      <text x="820" y="590" font-size="10" fill="#64748B">Prefer daisyUI first: .divider · .link · .skeleton · .animate-*</text>
+
+      <line x1="100" y1="712" x2="1540" y2="712" stroke="#E2E8F0"/>
+      <text x="100" y="748" font-size="22" font-weight="700" fill="#0F172A">daisyUI Components</text>
+      <text x="1540" y="748" text-anchor="end" font-size="12" fill="#64748B">classes · variants · examples</text>
+
+      <!-- Button -->
+      <g transform="translate(100,776)">
+        <rect x="0" y="0" width="712" height="215" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+        <text x="20" y="28" font-size="15" font-weight="700" fill="#0F172A">Button</text>
+        <text x="20" y="47" font-family="monospace" font-size="9" fill="#64748B">.btn · .btn-primary · .btn-outline · .btn-ghost · .btn-link · .btn-sm · .btn-lg · .btn-circle · .btn-wide · .btn-block</text>
+        <line x1="20" y1="58" x2="692" y2="58" stroke="#F1F5F9"/>
+
+        <rect x="20" y="74" width="77" height="28" rx="7" fill="#3b82f6"/>
+        <text x="58.5" y="92" text-anchor="middle" font-size="8.5" font-weight="700" fill="#FFFFFF">primary</text>
+        <rect x="105" y="74" width="77" height="28" rx="7" fill="#1565c0"/>
+        <text x="143.5" y="92" text-anchor="middle" font-size="8.5" font-weight="700" fill="#F9FAFB">secondary</text>
+        <rect x="190" y="74" width="77" height="28" rx="7" fill="#FFFFFF" stroke="#E2E8F0"/>
+        <text x="228.5" y="92" text-anchor="middle" font-size="8.5" font-weight="700" fill="#1F2937">accent</text>
+        <rect x="275" y="74" width="77" height="28" rx="7" fill="#FFFFFF" stroke="#E2E8F0"/>
+        <text x="313.5" y="92" text-anchor="middle" font-size="8.5" font-weight="700" fill="#1F2937">neutral</text>
+        <rect x="360" y="74" width="77" height="28" rx="7" fill="#1565c0"/>
+        <text x="398.5" y="92" text-anchor="middle" font-size="8.5" font-weight="700" fill="#F9FAFB">info</text>
+        <rect x="445" y="74" width="77" height="28" rx="7" fill="#2e7d32"/>
+        <text x="483.5" y="92" text-anchor="middle" font-size="8.5" font-weight="700" fill="#F9FAFB">success</text>
+        <rect x="530" y="74" width="77" height="28" rx="7" fill="#ca8a04"/>
+        <text x="568.5" y="92" text-anchor="middle" font-size="8.5" font-weight="700" fill="#F9FAFB">warning</text>
+        <rect x="615" y="74" width="77" height="28" rx="7" fill="#c62828"/>
+        <text x="653.5" y="92" text-anchor="middle" font-size="8.5" font-weight="700" fill="#F9FAFB">error</text>
+
+        <rect x="20" y="110" width="96" height="28" rx="7" fill="#FFFFFF" stroke="#3b82f6"/>
+        <text x="68" y="128" text-anchor="middle" font-size="8.5" font-weight="700" fill="#3b82f6">outline</text>
+        <rect x="124" y="110" width="80" height="28" rx="7" fill="#F8FAFC"/>
+        <text x="164" y="128" text-anchor="middle" font-size="8.5" font-weight="700" fill="#3b82f6">ghost</text>
+        <text x="220" y="128" font-size="8.5" font-weight="700" fill="#3b82f6">link</text>
+        <line x1="220" y1="131" x2="248" y2="131" stroke="#3b82f6"/>
+        <rect x="266" y="110" width="82" height="28" rx="7" fill="#F1F5F9"/>
+        <text x="307" y="128" text-anchor="middle" font-size="8.5" font-weight="700" fill="#94A3B8">disabled</text>
+        <rect x="356" y="110" width="30" height="28" rx="7" fill="#FFFFFF" stroke="#CBD5E1"/>
+        <text x="371" y="128" text-anchor="middle" font-size="12" fill="#1F2937">+</text>
+        <circle cx="409" cy="124" r="15" fill="#FFFFFF" stroke="#CBD5E1"/>
+        <polygon points="405,117 405,131 417,124" fill="#1F2937"/>
+        <rect x="432" y="110" width="76" height="28" rx="7" fill="#3b82f6"/>
+        <circle cx="450" cy="124" r="6" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-dasharray="26 12"/>
+        <text x="480" y="128" font-size="8.5" font-weight="700" fill="#FFFFFF">loading</text>
+        <rect x="516" y="110" width="176" height="28" rx="7" fill="#EEF2FF" stroke="#C7D2FE"/>
+        <text x="604" y="128" text-anchor="middle" font-size="8.5" font-weight="700" fill="#4338CA">btn-wide</text>
+
+        <rect x="20" y="154" width="42" height="20" rx="5" fill="#EEF2FF" stroke="#C7D2FE"/>
+        <text x="41" y="167" text-anchor="middle" font-size="7" font-weight="700" fill="#4338CA">xs</text>
+        <rect x="70" y="150" width="48" height="24" rx="6" fill="#EEF2FF" stroke="#C7D2FE"/>
+        <text x="94" y="166" text-anchor="middle" font-size="7.5" font-weight="700" fill="#4338CA">sm</text>
+        <rect x="126" y="147" width="54" height="28" rx="7" fill="#EEF2FF" stroke="#C7D2FE"/>
+        <text x="153" y="165" text-anchor="middle" font-size="8" font-weight="700" fill="#4338CA">md</text>
+        <rect x="188" y="143" width="64" height="34" rx="8" fill="#EEF2FF" stroke="#C7D2FE"/>
+        <text x="220" y="165" text-anchor="middle" font-size="9" font-weight="700" fill="#4338CA">lg</text>
+        <text x="272" y="166" font-size="8.5" fill="#64748B">sizes: btn-xs → btn-lg</text>
+        <rect x="20" y="186" width="672" height="24" rx="6" fill="#3b82f6"/>
+        <text x="356" y="202" text-anchor="middle" font-size="8.5" font-weight="700" fill="#FFFFFF">btn-block</text>
       </g>
-      <g>
-        <rect x="416" y="215" width="120" height="84" rx="10" fill="#E0E7FF"/>
-        <text x="430" y="249" font-size="13" font-weight="700" fill="#312E81">Indigo 100</text>
-        <text x="430" y="271" font-size="11" fill="#4338CA">#E0E7FF</text>
-      </g>
-      <g>
-        <rect x="552" y="215" width="120" height="84" rx="10" fill="#A5B4FC"/>
-        <text x="566" y="249" font-size="13" font-weight="700" fill="#312E81">Indigo 300</text>
-        <text x="566" y="271" font-size="11" fill="#3730A3">#A5B4FC</text>
-      </g>
-      <g>
-        <rect x="688" y="215" width="120" height="84" rx="10" fill="#6366F1"/>
-        <text x="702" y="249" font-size="13" font-weight="700" fill="#FFFFFF">Indigo 500</text>
-        <text x="702" y="271" font-size="11" fill="#E0E7FF">#6366F1</text>
-      </g>
-      <g>
-        <rect x="824" y="215" width="120" height="84" rx="10" fill="#4338CA"/>
-        <text x="838" y="249" font-size="13" font-weight="700" fill="#FFFFFF">Indigo 700</text>
-        <text x="838" y="271" font-size="11" fill="#E0E7FF">#4338CA</text>
-      </g>
-      <g>
-        <rect x="960" y="215" width="120" height="84" rx="10" fill="#312E81"/>
-        <text x="974" y="249" font-size="13" font-weight="700" fill="#FFFFFF">Indigo 900</text>
-        <text x="974" y="271" font-size="11" fill="#C7D2FE">#312E81</text>
-      </g>
 
-      <!-- Secondary -->
-      <text x="100" y="373" font-size="16" font-weight="700" fill="#0F172A">Secondary</text>
-      <g>
-        <rect x="280" y="325" width="120" height="84" rx="10" fill="#D1FAE5"/>
-        <text x="294" y="359" font-size="13" font-weight="700" fill="#064E3B">Emerald 100</text>
-        <text x="294" y="381" font-size="11" fill="#047857">#D1FAE5</text>
-      </g>
-      <g>
-        <rect x="416" y="325" width="120" height="84" rx="10" fill="#6EE7B7"/>
-        <text x="430" y="359" font-size="13" font-weight="700" fill="#064E3B">Emerald 300</text>
-        <text x="430" y="381" font-size="11" fill="#047857">#6EE7B7</text>
-      </g>
-      <g>
-        <rect x="552" y="325" width="120" height="84" rx="10" fill="#34D399"/>
-        <text x="566" y="359" font-size="13" font-weight="700" fill="#064E3B">Emerald 400</text>
-        <text x="566" y="381" font-size="11" fill="#047857">#34D399</text>
-      </g>
-      <g>
-        <rect x="688" y="325" width="120" height="84" rx="10" fill="#10B981"/>
-        <text x="702" y="359" font-size="13" font-weight="700" fill="#FFFFFF">Emerald 500</text>
-        <text x="702" y="381" font-size="11" fill="#D1FAE5">#10B981</text>
-      </g>
-      <g>
-        <rect x="824" y="325" width="120" height="84" rx="10" fill="#047857"/>
-        <text x="838" y="359" font-size="13" font-weight="700" fill="#FFFFFF">Emerald 700</text>
-        <text x="838" y="381" font-size="11" fill="#D1FAE5">#047857</text>
-      </g>
+      <!-- Badge -->
+      <g transform="translate(828,776)">
+        <rect x="0" y="0" width="712" height="215" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+        <text x="20" y="28" font-size="15" font-weight="700" fill="#0F172A">Badge &amp; Status</text>
+        <text x="20" y="47" font-family="monospace" font-size="9" fill="#64748B">.badge · .badge-{primary|secondary|info|success|warning|error} · .badge-soft · .badge-outline · .badge-dash · .status</text>
+        <line x1="20" y1="58" x2="692" y2="58" stroke="#F1F5F9"/>
 
-      <!-- Neutral -->
-      <text x="100" y="483" font-size="16" font-weight="700" fill="#0F172A">Neutral</text>
-      <g>
-        <rect x="280" y="435" width="120" height="84" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
-        <text x="294" y="469" font-size="13" font-weight="700" fill="#334155">Gray 50</text>
-        <text x="294" y="491" font-size="11" fill="#475569">#F8FAFC</text>
-      </g>
-      <g>
-        <rect x="416" y="435" width="120" height="84" rx="10" fill="#E2E8F0"/>
-        <text x="430" y="469" font-size="13" font-weight="700" fill="#334155">Gray 200</text>
-        <text x="430" y="491" font-size="11" fill="#475569">#E2E8F0</text>
-      </g>
-      <g>
-        <rect x="552" y="435" width="120" height="84" rx="10" fill="#CBD5E1"/>
-        <text x="566" y="469" font-size="13" font-weight="700" fill="#334155">Gray 300</text>
-        <text x="566" y="491" font-size="11" fill="#475569">#CBD5E1</text>
-      </g>
-      <g>
-        <rect x="688" y="435" width="120" height="84" rx="10" fill="#94A3B8"/>
-        <text x="702" y="469" font-size="13" font-weight="700" fill="#1E293B">Gray 400</text>
-        <text x="702" y="491" font-size="11" fill="#334155">#94A3B8</text>
-      </g>
-      <g>
-        <rect x="824" y="435" width="120" height="84" rx="10" fill="#475569"/>
-        <text x="838" y="469" font-size="13" font-weight="700" fill="#FFFFFF">Gray 600</text>
-        <text x="838" y="491" font-size="11" fill="#E2E8F0">#475569</text>
-      </g>
-      <g>
-        <rect x="960" y="435" width="120" height="84" rx="10" fill="#0F172A"/>
-        <text x="974" y="469" font-size="13" font-weight="700" fill="#FFFFFF">Gray 900</text>
-        <text x="974" y="491" font-size="11" fill="#CBD5E1">#0F172A</text>
+        <rect x="20" y="74" width="68" height="24" rx="12" fill="#3b82f6"/>
+        <text x="54" y="90" text-anchor="middle" font-size="8.5" font-weight="700" fill="#FFFFFF">primary</text>
+        <rect x="96" y="74" width="84" height="24" rx="12" fill="#1565c0"/>
+        <text x="138" y="90" text-anchor="middle" font-size="8.5" font-weight="700" fill="#F9FAFB">secondary</text>
+        <rect x="188" y="74" width="64" height="24" rx="12" fill="#1565c0"/>
+        <text x="220" y="90" text-anchor="middle" font-size="8.5" font-weight="700" fill="#F9FAFB">info</text>
+        <rect x="260" y="74" width="68" height="24" rx="12" fill="#2e7d32"/>
+        <text x="294" y="90" text-anchor="middle" font-size="8.5" font-weight="700" fill="#F9FAFB">success</text>
+        <rect x="336" y="74" width="68" height="24" rx="12" fill="#ca8a04"/>
+        <text x="370" y="90" text-anchor="middle" font-size="8.5" font-weight="700" fill="#F9FAFB">warning</text>
+        <rect x="412" y="74" width="60" height="24" rx="12" fill="#c62828"/>
+        <text x="442" y="90" text-anchor="middle" font-size="8.5" font-weight="700" fill="#F9FAFB">error</text>
+        <rect x="480" y="74" width="64" height="24" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+        <text x="512" y="90" text-anchor="middle" font-size="8.5" font-weight="700" fill="#1F2937">accent</text>
+        <rect x="552" y="74" width="68" height="24" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+        <text x="586" y="90" text-anchor="middle" font-size="8.5" font-weight="700" fill="#1F2937">neutral</text>
+
+        <rect x="20" y="108" width="80" height="24" rx="12" fill="#EEF2FF"/>
+        <text x="60" y="124" text-anchor="middle" font-size="8.5" font-weight="700" fill="#4338CA">badge-soft</text>
+        <rect x="108" y="108" width="80" height="24" rx="12" fill="#D1FAE5"/>
+        <text x="148" y="124" text-anchor="middle" font-size="8.5" font-weight="700" fill="#047857">success</text>
+        <rect x="196" y="108" width="80" height="24" rx="12" fill="#FEF3C7"/>
+        <text x="236" y="124" text-anchor="middle" font-size="8.5" font-weight="700" fill="#92400E">warning</text>
+        <rect x="284" y="108" width="80" height="24" rx="12" fill="#FFE4E6"/>
+        <text x="324" y="124" text-anchor="middle" font-size="8.5" font-weight="700" fill="#BE123C">error</text>
+        <rect x="372" y="108" width="70" height="24" rx="12" fill="#DBEAFE"/>
+        <text x="407" y="124" text-anchor="middle" font-size="8.5" font-weight="700" fill="#1565c0">info</text>
+
+        <rect x="20" y="142" width="84" height="24" rx="12" fill="#FFFFFF" stroke="#3b82f6"/>
+        <text x="62" y="158" text-anchor="middle" font-size="8.5" font-weight="700" fill="#3b82f6">outline</text>
+        <rect x="112" y="142" width="84" height="24" rx="12" fill="#FFFFFF" stroke="#2e7d32"/>
+        <text x="154" y="158" text-anchor="middle" font-size="8.5" font-weight="700" fill="#2e7d32">success</text>
+        <rect x="204" y="142" width="96" height="24" rx="12" fill="#FFFFFF" stroke="#3b82f6" stroke-dasharray="4 3"/>
+        <text x="252" y="158" text-anchor="middle" font-size="8.5" font-weight="700" fill="#3b82f6">badge-dash</text>
+        <rect x="308" y="142" width="70" height="24" rx="12" fill="#F1F5F9"/>
+        <text x="343" y="158" text-anchor="middle" font-size="8.5" font-weight="700" fill="#475569">ghost</text>
+
+        <circle cx="28" cy="183" r="5" fill="#2e7d32"/>
+        <text x="40" y="187" font-size="9" fill="#334155">online</text>
+        <circle cx="110" cy="183" r="5" fill="#ca8a04"/>
+        <text x="122" y="187" font-size="9" fill="#334155">away</text>
+        <circle cx="180" cy="183" r="5" fill="#c62828"/>
+        <text x="192" y="187" font-size="9" fill="#334155">offline</text>
+        <circle cx="260" cy="183" r="8" fill="#3b82f6" opacity="0.2"/>
+        <circle cx="260" cy="183" r="5" fill="#3b82f6"/>
+        <text x="272" y="187" font-size="9" fill="#334155">recording</text>
+        <text x="360" y="187" font-family="monospace" font-size="8.5" fill="#94A3B8">status-success · status-warning · status-error</text>
       </g>
 
-      <!-- Semantic -->
-      <text x="100" y="593" font-size="16" font-weight="700" fill="#0F172A">Semantic</text>
-      <g>
-        <rect x="280" y="545" width="150" height="84" rx="10" fill="#10B981"/>
-        <text x="294" y="579" font-size="13" font-weight="700" fill="#FFFFFF">Success</text>
-        <text x="294" y="601" font-size="11" fill="#D1FAE5">#10B981</text>
+      <!-- Card -->
+      <g transform="translate(100,1007)">
+        <rect x="0" y="0" width="712" height="215" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+        <text x="20" y="28" font-size="15" font-weight="700" fill="#0F172A">Card</text>
+        <text x="20" y="47" font-family="monospace" font-size="9" fill="#64748B">.card · .card-body · .card-title · .card-actions · .card-border · .card-side · .image-full</text>
+        <line x1="20" y1="58" x2="692" y2="58" stroke="#F1F5F9"/>
+
+        <rect x="20" y="70" width="326" height="126" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+        <rect x="36" y="82" width="74" height="18" rx="9" fill="#D1FAE5"/>
+        <text x="73" y="94" text-anchor="middle" font-size="7.5" font-weight="700" fill="#047857">Offline ready</text>
+        <text x="36" y="122" font-size="12" font-weight="700" fill="#0F172A">Record in seconds</text>
+        <rect x="36" y="132" width="270" height="6" rx="3" fill="#E2E8F0"/>
+        <rect x="36" y="144" width="230" height="6" rx="3" fill="#E2E8F0"/>
+        <rect x="36" y="156" width="250" height="6" rx="3" fill="#E2E8F0"/>
+        <rect x="36" y="168" width="76" height="20" rx="5" fill="#3b82f6"/>
+        <text x="74" y="182" text-anchor="middle" font-size="8.5" font-weight="700" fill="#FFFFFF">Start</text>
+
+        <rect x="366" y="70" width="326" height="126" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+        <rect x="366" y="70" width="100" height="126" rx="10" fill="#EEF2FF"/>
+        <polygon points="404,120 404,146 424,133" fill="#4338CA"/>
+        <text x="482" y="104" font-size="11" font-weight="700" fill="#0F172A">Split card</text>
+        <rect x="482" y="114" width="180" height="6" rx="3" fill="#E2E8F0"/>
+        <rect x="482" y="126" width="150" height="6" rx="3" fill="#E2E8F0"/>
+        <rect x="482" y="148" width="70" height="20" rx="5" fill="#3b82f6"/>
+        <text x="517" y="162" text-anchor="middle" font-size="8.5" font-weight="700" fill="#FFFFFF">Open</text>
+        <text x="676" y="186" text-anchor="end" font-family="monospace" font-size="8" fill="#94A3B8">card-side</text>
+        <text x="330" y="186" text-anchor="end" font-family="monospace" font-size="8" fill="#94A3B8">card-border</text>
       </g>
-      <g>
-        <rect x="450" y="545" width="150" height="84" rx="10" fill="#F59E0B"/>
-        <text x="464" y="579" font-size="13" font-weight="700" fill="#78350F">Warning</text>
-        <text x="464" y="601" font-size="11" fill="#92400E">#F59E0B</text>
+
+      <!-- Input & Textarea -->
+      <g transform="translate(828,1007)">
+        <rect x="0" y="0" width="712" height="215" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+        <text x="20" y="28" font-size="15" font-weight="700" fill="#0F172A">Input &amp; Textarea</text>
+        <text x="20" y="47" font-family="monospace" font-size="9" fill="#64748B">.input · .input-primary · .input-error · .input-sm · .input-lg · .textarea · .label</text>
+        <line x1="20" y1="58" x2="692" y2="58" stroke="#F1F5F9"/>
+
+        <text x="20" y="78" font-size="9" fill="#64748B">Email</text>
+        <rect x="20" y="84" width="300" height="30" rx="7" fill="#FFFFFF" stroke="#E2E8F0"/>
+        <text x="32" y="103" font-size="9.5" fill="#94A3B8">you@example.com</text>
+        <text x="20" y="128" font-size="9" fill="#c62828">Password · error</text>
+        <rect x="20" y="134" width="300" height="30" rx="7" fill="#FFFFFF" stroke="#c62828"/>
+        <text x="32" y="153" font-size="9.5" fill="#c62828">Required</text>
+        <text x="20" y="178" font-size="9" fill="#64748B">input-sm</text>
+        <rect x="20" y="184" width="180" height="24" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+        <text x="30" y="200" font-size="8.5" fill="#94A3B8">Search settings</text>
+        <rect x="210" y="184" width="110" height="24" rx="6" fill="#EEF2FF" stroke="#3b82f6"/>
+        <text x="265" y="200" text-anchor="middle" font-size="8.5" font-weight="700" fill="#4338CA">primary</text>
+
+        <text x="360" y="78" font-size="9" fill="#64748B">Notes · textarea</text>
+        <rect x="360" y="84" width="332" height="70" rx="7" fill="#FFFFFF" stroke="#E2E8F0"/>
+        <text x="372" y="102" font-size="8.5" fill="#94A3B8">Add a short description...</text>
+        <line x1="676" y1="146" x2="684" y2="138" stroke="#CBD5E1"/>
+        <line x1="680" y1="150" x2="688" y2="142" stroke="#CBD5E1"/>
+        <text x="360" y="172" font-size="9" fill="#64748B">input-lg</text>
+        <rect x="360" y="178" width="332" height="28" rx="7" fill="#FFFFFF" stroke="#E2E8F0"/>
+        <text x="372" y="196" font-size="9.5" fill="#334155">Large input</text>
       </g>
-      <g>
-        <rect x="620" y="545" width="150" height="84" rx="10" fill="#F43F5E"/>
-        <text x="634" y="579" font-size="13" font-weight="700" fill="#FFFFFF">Error</text>
-        <text x="634" y="601" font-size="11" fill="#FFE4E6">#F43F5E</text>
+
+      <!-- Select & File -->
+      <g transform="translate(100,1238)">
+        <rect x="0" y="0" width="712" height="215" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+        <text x="20" y="28" font-size="15" font-weight="700" fill="#0F172A">Select &amp; File</text>
+        <text x="20" y="47" font-family="monospace" font-size="9" fill="#64748B">.select · .select-primary · .select-error · .select-sm · .file-input · .file-input-primary</text>
+        <line x1="20" y1="58" x2="692" y2="58" stroke="#F1F5F9"/>
+
+        <text x="20" y="78" font-size="9" fill="#64748B">Camera</text>
+        <rect x="20" y="84" width="300" height="30" rx="7" fill="#FFFFFF" stroke="#E2E8F0"/>
+        <text x="32" y="103" font-size="9.5" fill="#334155">Front camera</text>
+        <polyline points="292,96 300,104 308,96" fill="none" stroke="#64748B" stroke-width="1.5"/>
+        <text x="20" y="128" font-size="9" fill="#64748B">Resolution</text>
+        <rect x="20" y="134" width="300" height="30" rx="7" fill="#EEF2FF" stroke="#3b82f6"/>
+        <text x="32" y="153" font-size="9.5" fill="#4338CA">1080p · 60 FPS</text>
+        <polyline points="292,146 300,154 308,146" fill="none" stroke="#4338CA" stroke-width="1.5"/>
+        <text x="20" y="178" font-size="9" fill="#c62828">Audio device · select-error</text>
+        <rect x="20" y="184" width="300" height="30" rx="7" fill="#FFFFFF" stroke="#c62828"/>
+        <text x="32" y="203" font-size="9.5" fill="#c62828">No device found</text>
+
+        <text x="360" y="78" font-size="9" fill="#64748B">Upload preset</text>
+        <rect x="360" y="84" width="332" height="34" rx="7" fill="#FFFFFF" stroke="#E2E8F0"/>
+        <rect x="364" y="88" width="94" height="26" rx="5" fill="#F1F5F9"/>
+        <text x="411" y="105" text-anchor="middle" font-size="8.5" font-weight="700" fill="#334155">Choose file</text>
+        <text x="470" y="105" font-size="9" fill="#94A3B8">No file chosen</text>
+        <rect x="360" y="130" width="332" height="34" rx="7" fill="#EEF2FF" stroke="#3b82f6"/>
+        <rect x="364" y="134" width="94" height="26" rx="5" fill="#3b82f6"/>
+        <text x="411" y="151" text-anchor="middle" font-size="8.5" font-weight="700" fill="#FFFFFF">Choose</text>
+        <text x="470" y="151" font-size="9" fill="#4338CA">preset.json</text>
+        <text x="360" y="188" font-family="monospace" font-size="8.5" fill="#94A3B8">file-input-primary · file-input-sm</text>
       </g>
-      <g>
-        <rect x="790" y="545" width="150" height="84" rx="10" fill="#3B82F6"/>
-        <text x="804" y="579" font-size="13" font-weight="700" fill="#FFFFFF">Info</text>
-        <text x="804" y="601" font-size="11" fill="#DBEAFE">#3B82F6</text>
+
+      <!-- Controls -->
+      <g transform="translate(828,1238)">
+        <rect x="0" y="0" width="712" height="215" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+        <text x="20" y="28" font-size="15" font-weight="700" fill="#0F172A">Checkbox · Radio · Toggle · Range</text>
+        <text x="20" y="47" font-family="monospace" font-size="9" fill="#64748B">.checkbox · .checkbox-primary · .radio · .radio-primary · .toggle · .toggle-success · .range · .range-primary</text>
+        <line x1="20" y1="58" x2="692" y2="58" stroke="#F1F5F9"/>
+
+        <rect x="20" y="74" width="18" height="18" rx="4" fill="#3b82f6"/>
+        <path d="M24 83 l4 4 l7 -8" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+        <text x="46" y="87" font-size="9" fill="#334155">Microphone</text>
+        <rect x="180" y="74" width="18" height="18" rx="4" fill="#FFFFFF" stroke="#CBD5E1"/>
+        <text x="206" y="87" font-size="9" fill="#334155">System audio</text>
+        <circle cx="399" cy="83" r="9" fill="#3b82f6"/>
+        <circle cx="399" cy="83" r="3.5" fill="#FFFFFF"/>
+        <text x="416" y="87" font-size="9" fill="#334155">MP4</text>
+        <circle cx="500" cy="83" r="9" fill="#FFFFFF" stroke="#CBD5E1"/>
+        <text x="516" y="87" font-size="9" fill="#334155">GIF</text>
+
+        <rect x="20" y="108" width="40" height="22" rx="11" fill="#2e7d32"/>
+        <circle cx="49" cy="119" r="8" fill="#FFFFFF"/>
+        <text x="70" y="122" font-family="monospace" font-size="8.5" fill="#64748B">toggle-success</text>
+        <rect x="190" y="108" width="40" height="22" rx="11" fill="#CBD5E1"/>
+        <circle cx="201" cy="119" r="8" fill="#FFFFFF"/>
+        <text x="240" y="122" font-family="monospace" font-size="8.5" fill="#64748B">toggle</text>
+        <rect x="330" y="108" width="40" height="22" rx="11" fill="#3b82f6"/>
+        <circle cx="359" cy="119" r="8" fill="#FFFFFF"/>
+        <text x="380" y="122" font-family="monospace" font-size="8.5" fill="#64748B">toggle-primary</text>
+
+        <text x="20" y="146" font-size="8.5" fill="#64748B">Volume · range-primary</text>
+        <rect x="20" y="154" width="300" height="6" rx="3" fill="#E2E8F0"/>
+        <rect x="20" y="154" width="180" height="6" rx="3" fill="#3b82f6"/>
+        <circle cx="200" cy="157" r="9" fill="#3b82f6" stroke="#FFFFFF" stroke-width="2"/>
+        <text x="380" y="146" font-size="8.5" fill="#64748B">Quality · range-success</text>
+        <rect x="380" y="154" width="300" height="6" rx="3" fill="#E2E8F0"/>
+        <rect x="380" y="154" width="258" height="6" rx="3" fill="#2e7d32"/>
+        <circle cx="638" cy="157" r="9" fill="#2e7d32" stroke="#FFFFFF" stroke-width="2"/>
+        <text x="20" y="190" font-size="8.5" fill="#94A3B8">Native form controls styled by daisyUI.</text>
       </g>
 
-      <!-- Spacing -->
-      <text x="100" y="700" font-size="22" font-weight="700" fill="#0F172A">Spacing Scale</text>
-      <text x="1540" y="700" text-anchor="end" font-size="13" fill="#64748B">4px base grid · space-1 to space-10</text>
+      <!-- Alert -->
+      <g transform="translate(100,1469)">
+        <rect x="0" y="0" width="712" height="215" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+        <text x="20" y="28" font-size="15" font-weight="700" fill="#0F172A">Alert</text>
+        <text x="20" y="47" font-family="monospace" font-size="9" fill="#64748B">.alert · .alert-info · .alert-success · .alert-warning · .alert-error · .alert-soft · .alert-outline</text>
+        <line x1="20" y1="58" x2="692" y2="58" stroke="#F1F5F9"/>
 
-      <text x="100" y="750" font-size="14" fill="#334155">space-1</text>
-      <rect x="230" y="736" width="28" height="18" rx="4" fill="#6366F1"/>
-      <text x="270" y="750" font-size="13" fill="#475569">4px</text>
+        <rect x="20" y="70" width="672" height="30" rx="7" fill="#DBEAFE"/>
+        <circle cx="34" cy="85" r="8" fill="#1565c0"/>
+        <text x="34" y="88" text-anchor="middle" font-size="8" font-weight="700" fill="#FFFFFF">i</text>
+        <text x="50" y="89" font-size="9" fill="#1565c0">New version available.</text>
+        <text x="676" y="89" text-anchor="end" font-family="monospace" font-size="8" fill="#1565c0">alert-info</text>
 
-      <text x="100" y="790" font-size="14" fill="#334155">space-2</text>
-      <rect x="230" y="776" width="56" height="18" rx="4" fill="#6366F1"/>
-      <text x="298" y="790" font-size="13" fill="#475569">8px</text>
+        <rect x="20" y="107" width="672" height="30" rx="7" fill="#D1FAE5"/>
+        <circle cx="34" cy="122" r="8" fill="#2e7d32"/>
+        <path d="M30 122 l3 3 l6 -7" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+        <text x="50" y="126" font-size="9" fill="#047857">Recording saved locally.</text>
+        <text x="676" y="126" text-anchor="end" font-family="monospace" font-size="8" fill="#047857">alert-success</text>
 
-      <text x="100" y="830" font-size="14" fill="#334155">space-3</text>
-      <rect x="230" y="816" width="84" height="18" rx="4" fill="#6366F1"/>
-      <text x="326" y="830" font-size="13" fill="#475569">12px</text>
+        <rect x="20" y="144" width="672" height="30" rx="7" fill="#FEF3C7"/>
+        <circle cx="34" cy="159" r="8" fill="#ca8a04"/>
+        <text x="34" y="162" text-anchor="middle" font-size="9" font-weight="700" fill="#FFFFFF">!</text>
+        <text x="50" y="163" font-size="9" fill="#92400E">Microphone permission is off.</text>
+        <text x="676" y="163" text-anchor="end" font-family="monospace" font-size="8" fill="#92400E">alert-warning</text>
 
-      <text x="100" y="870" font-size="14" fill="#334155">space-4</text>
-      <rect x="230" y="856" width="112" height="18" rx="4" fill="#6366F1"/>
-      <text x="354" y="870" font-size="13" fill="#475569">16px</text>
+        <rect x="20" y="181" width="672" height="30" rx="7" fill="#FFE4E6"/>
+        <circle cx="34" cy="196" r="8" fill="#c62828"/>
+        <text x="34" y="199" text-anchor="middle" font-size="9" font-weight="700" fill="#FFFFFF">!</text>
+        <text x="50" y="200" font-size="9" fill="#BE123C">Screen capture was cancelled.</text>
+        <text x="676" y="200" text-anchor="end" font-family="monospace" font-size="8" fill="#BE123C">alert-error</text>
+      </g>
 
-      <text x="100" y="910" font-size="14" fill="#334155">space-5</text>
-      <rect x="230" y="896" width="140" height="18" rx="4" fill="#6366F1"/>
-      <text x="382" y="910" font-size="13" fill="#475569">20px</text>
+      <!-- Tabs -->
+      <g transform="translate(828,1469)">
+        <rect x="0" y="0" width="712" height="215" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+        <text x="20" y="28" font-size="15" font-weight="700" fill="#0F172A">Tabs</text>
+        <text x="20" y="47" font-family="monospace" font-size="9" fill="#64748B">.tabs · .tabs-box · .tabs-border · .tab · .tab-active · .tab-disabled · .tab-content</text>
+        <line x1="20" y1="58" x2="692" y2="58" stroke="#F1F5F9"/>
 
-      <text x="850" y="750" font-size="14" fill="#334155">space-6</text>
-      <rect x="980" y="736" width="168" height="18" rx="4" fill="#6366F1"/>
-      <text x="1160" y="750" font-size="13" fill="#475569">24px</text>
+        <rect x="20" y="68" width="672" height="34" rx="8" fill="#F1F5F9"/>
+        <rect x="24" y="72" width="120" height="26" rx="6" fill="#FFFFFF"/>
+        <text x="84" y="90" text-anchor="middle" font-size="9" font-weight="700" fill="#0F172A">Screen</text>
+        <text x="180" y="90" text-anchor="middle" font-size="9" fill="#64748B">Window</text>
+        <text x="280" y="90" text-anchor="middle" font-size="9" fill="#64748B">Tab</text>
+        <text x="380" y="90" text-anchor="middle" font-size="9" fill="#64748B">Settings</text>
+        <text x="490" y="90" text-anchor="middle" font-size="9" fill="#CBD5E1">Disabled</text>
+        <text x="676" y="90" text-anchor="end" font-family="monospace" font-size="8" fill="#94A3B8">tabs-box</text>
 
-      <text x="850" y="790" font-size="14" fill="#334155">space-7</text>
-      <rect x="980" y="776" width="196" height="18" rx="4" fill="#6366F1"/>
-      <text x="1188" y="790" font-size="13" fill="#475569">28px</text>
+        <text x="40" y="134" font-size="9" font-weight="700" fill="#3b82f6">Screen</text>
+        <text x="140" y="134" font-size="9" fill="#64748B">Window</text>
+        <text x="240" y="134" font-size="9" fill="#64748B">Tab</text>
+        <text x="340" y="134" font-size="9" fill="#64748B">Settings</text>
+        <line x1="20" y1="144" x2="692" y2="144" stroke="#E2E8F0"/>
+        <rect x="20" y="142" width="90" height="3" fill="#3b82f6"/>
+        <text x="676" y="134" text-anchor="end" font-family="monospace" font-size="8" fill="#94A3B8">tabs-border · tab-active</text>
 
-      <text x="850" y="830" font-size="14" fill="#334155">space-8</text>
-      <rect x="980" y="816" width="224" height="18" rx="4" fill="#6366F1"/>
-      <text x="1216" y="830" font-size="13" fill="#475569">32px</text>
+        <text x="20" y="188" font-family="monospace" font-size="8.5" fill="#94A3B8">tabs-box · tabs-border · tab-active · tab-disabled · tabs-xs</text>
+      </g>
 
-      <text x="850" y="870" font-size="14" fill="#334155">space-9</text>
-      <rect x="980" y="856" width="252" height="18" rx="4" fill="#6366F1"/>
-      <text x="1244" y="870" font-size="13" fill="#475569">36px</text>
+      <!-- Navbar & Menu -->
+      <g transform="translate(100,1700)">
+        <rect x="0" y="0" width="712" height="215" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+        <text x="20" y="28" font-size="15" font-weight="700" fill="#0F172A">Navbar &amp; Menu</text>
+        <text x="20" y="47" font-family="monospace" font-size="9" fill="#64748B">.navbar · .navbar-start · .navbar-center · .navbar-end · .menu · .menu-horizontal · .active</text>
+        <line x1="20" y1="58" x2="692" y2="58" stroke="#F1F5F9"/>
 
-      <text x="850" y="910" font-size="14" fill="#334155">space-10</text>
-      <rect x="980" y="896" width="280" height="18" rx="4" fill="#6366F1"/>
-      <text x="1272" y="910" font-size="13" fill="#475569">40px</text>
+        <rect x="20" y="68" width="672" height="36" rx="8" fill="#FFFFFF" stroke="#E2E8F0"/>
+        <circle cx="40" cy="86" r="7" fill="#3b82f6"/>
+        <text x="54" y="90" font-size="9.5" font-weight="700" fill="#0F172A">Recorder</text>
+        <text x="420" y="90" font-size="8.5" fill="#64748B">Features</text>
+        <text x="500" y="90" font-size="8.5" fill="#64748B">FAQ</text>
+        <rect x="590" y="75" width="84" height="22" rx="5" fill="#3b82f6"/>
+        <text x="632" y="89" text-anchor="middle" font-size="8.5" font-weight="700" fill="#FFFFFF">Install</text>
 
-      <!-- Radius & Typography -->
-      <text x="100" y="985" font-size="22" font-weight="700" fill="#0F172A">Radius &amp; Typography</text>
+        <rect x="20" y="116" width="310" height="80" rx="8" fill="#FFFFFF" stroke="#E2E8F0"/>
+        <rect x="28" y="124" width="294" height="20" rx="4" fill="#E2E8F0"/>
+        <text x="38" y="137" font-size="8.5" font-weight="700" fill="#0F172A">Overview</text>
+        <text x="38" y="159" font-size="8.5" fill="#475569">Recordings</text>
+        <text x="38" y="181" font-size="8.5" fill="#475569">Settings</text>
 
-      <text x="100" y="1015" font-size="13" font-weight="700" fill="#334155">Radius</text>
+        <text x="360" y="140" font-size="8.5" fill="#64748B">Home</text>
+        <text x="400" y="140" font-size="8.5" fill="#94A3B8">›</text>
+        <text x="416" y="140" font-size="8.5" fill="#64748B">Recorder</text>
+        <text x="468" y="140" font-size="8.5" fill="#94A3B8">›</text>
+        <text x="484" y="140" font-size="8.5" font-weight="700" fill="#0F172A">Setup</text>
 
-      <rect x="100" y="1030" width="120" height="80" rx="4" fill="#EEF2FF" stroke="#A5B4FC"/>
-      <text x="160" y="1130" text-anchor="middle" font-size="12" fill="#475569">4px · sm</text>
+        <rect x="360" y="156" width="332" height="28" rx="7" fill="#F8FAFC"/>
+        <text x="376" y="174" font-size="8.5" font-weight="700" fill="#0F172A">Overview</text>
+        <text x="448" y="174" font-size="8.5" fill="#64748B">Files</text>
+        <text x="500" y="174" font-size="8.5" fill="#64748B">Settings</text>
+        <text x="676" y="174" text-anchor="end" font-family="monospace" font-size="8" fill="#94A3B8">menu-horizontal</text>
+      </g>
 
-      <rect x="240" y="1030" width="120" height="80" rx="8" fill="#EEF2FF" stroke="#A5B4FC"/>
-      <text x="300" y="1130" text-anchor="middle" font-size="12" fill="#475569">8px · md</text>
+      <!-- Progress, Loading & Skeleton -->
+      <g transform="translate(828,1700)">
+        <rect x="0" y="0" width="712" height="215" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+        <text x="20" y="28" font-size="15" font-weight="700" fill="#0F172A">Progress · Loading · Skeleton</text>
+        <text x="20" y="47" font-family="monospace" font-size="9" fill="#64748B">.progress · .progress-primary · .progress-success · .loading · .loading-spinner · .loading-dots · .skeleton</text>
+        <line x1="20" y1="58" x2="692" y2="58" stroke="#F1F5F9"/>
 
-      <rect x="380" y="1030" width="120" height="80" rx="12" fill="#EEF2FF" stroke="#A5B4FC"/>
-      <text x="440" y="1130" text-anchor="middle" font-size="12" fill="#475569">12px · lg</text>
+        <text x="20" y="80" font-size="8.5" fill="#64748B">progress-primary · 60%</text>
+        <rect x="20" y="86" width="320" height="8" rx="4" fill="#E2E8F0"/>
+        <rect x="20" y="86" width="192" height="8" rx="4" fill="#3b82f6"/>
+        <text x="20" y="114" font-size="8.5" fill="#64748B">progress-success · 85%</text>
+        <rect x="20" y="120" width="320" height="8" rx="4" fill="#E2E8F0"/>
+        <rect x="20" y="120" width="272" height="8" rx="4" fill="#2e7d32"/>
 
-      <rect x="520" y="1030" width="120" height="80" rx="20" fill="#EEF2FF" stroke="#A5B4FC"/>
-      <text x="580" y="1130" text-anchor="middle" font-size="12" fill="#475569">20px · xl</text>
+        <text x="20" y="152" font-size="8.5" fill="#64748B">loading-spinner</text>
+        <circle cx="32" cy="168" r="11" fill="none" stroke="#3b82f6" stroke-width="3" stroke-dasharray="52 18"/>
+        <circle cx="62" cy="168" r="4" fill="#3b82f6"/>
+        <circle cx="74" cy="168" r="4" fill="#3b82f6" opacity="0.65"/>
+        <circle cx="86" cy="168" r="4" fill="#3b82f6" opacity="0.3"/>
+        <circle cx="116" cy="168" r="11" fill="none" stroke="#3b82f6" stroke-width="3" stroke-dasharray="6 6"/>
+        <text x="136" y="172" font-size="8.5" fill="#64748B">loading-dots</text>
 
-      <text x="850" y="1015" font-size="13" font-weight="700" fill="#334155">Typography</text>
+        <circle cx="398" cy="86" r="16" fill="#E2E8F0"/>
+        <rect x="422" y="76" width="230" height="10" rx="5" fill="#E2E8F0"/>
+        <rect x="422" y="94" width="180" height="10" rx="5" fill="#E2E8F0"/>
+        <rect x="380" y="118" width="300" height="54" rx="8" fill="#E2E8F0"/>
+        <text x="380" y="188" font-family="monospace" font-size="8.5" fill="#94A3B8">skeleton · skeleton-text</text>
+      </g>
 
-      <text x="850" y="1044" font-size="11" fill="#64748B">Display · 40px</text>
-      <text x="850" y="1076" font-size="30" font-weight="700" fill="#0F172A">Screen Recorder</text>
+      <!-- Avatar & Indicator -->
+      <g transform="translate(100,1931)">
+        <rect x="0" y="0" width="712" height="215" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+        <text x="20" y="28" font-size="15" font-weight="700" fill="#0F172A">Avatar &amp; Indicator</text>
+        <text x="20" y="47" font-family="monospace" font-size="9" fill="#64748B">.avatar · .avatar-placeholder · .avatar-group · .indicator · .indicator-item · .badge · .status</text>
+        <line x1="20" y1="58" x2="692" y2="58" stroke="#F1F5F9"/>
 
-      <text x="850" y="1106" font-size="11" fill="#64748B">Heading · 24px</text>
-      <text x="850" y="1132" font-size="20" font-weight="700" fill="#0F172A">Everything you need</text>
+        <circle cx="48" cy="102" r="22" fill="#3b82f6"/>
+        <text x="48" y="107" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">KR</text>
+        <text x="48" y="136" text-anchor="middle" font-family="monospace" font-size="8" fill="#94A3B8">avatar</text>
 
-      <text x="850" y="1162" font-size="11" fill="#64748B">Body · 18px</text>
-      <text x="850" y="1186" font-size="15" fill="#475569">Simple screen recorder that works offline.</text>
+        <circle cx="112" cy="102" r="22" fill="#E2E8F0"/>
+        <circle cx="112" cy="96" r="6" fill="#64748B"/>
+        <path d="M100 114 c4 -9 20 -9 24 0" fill="#64748B"/>
+        <text x="112" y="136" text-anchor="middle" font-family="monospace" font-size="8" fill="#94A3B8">placeholder</text>
 
-      <text x="850" y="1216" font-size="11" fill="#64748B">Caption · 12px</text>
-      <text x="850" y="1238" font-size="11" fill="#64748B">Works offline · Free · Private</text>
+        <circle cx="180" cy="102" r="21" fill="#EEF2FF" stroke="#FFFFFF" stroke-width="3"/>
+        <text x="180" y="106" text-anchor="middle" font-size="8" font-weight="700" fill="#4338CA">A</text>
+        <circle cx="206" cy="102" r="21" fill="#D1FAE5" stroke="#FFFFFF" stroke-width="3"/>
+        <text x="206" y="106" text-anchor="middle" font-size="8" font-weight="700" fill="#047857">B</text>
+        <circle cx="232" cy="102" r="21" fill="#DBEAFE" stroke="#FFFFFF" stroke-width="3"/>
+        <text x="232" y="106" text-anchor="middle" font-size="8" font-weight="700" fill="#1565c0">C</text>
+        <text x="206" y="136" text-anchor="middle" font-family="monospace" font-size="8" fill="#94A3B8">avatar-group</text>
+
+        <circle cx="320" cy="102" r="22" fill="#DBEAFE"/>
+        <text x="320" y="107" text-anchor="middle" font-size="9" font-weight="700" fill="#1565c0">SR</text>
+        <circle cx="336" cy="86" r="8" fill="#2e7d32" stroke="#FFFFFF" stroke-width="2"/>
+        <text x="320" y="136" text-anchor="middle" font-family="monospace" font-size="8" fill="#94A3B8">indicator</text>
+
+        <circle cx="400" cy="102" r="22" fill="#FEF3C7"/>
+        <text x="400" y="107" text-anchor="middle" font-size="9" font-weight="700" fill="#92400E">JD</text>
+        <circle cx="416" cy="86" r="8" fill="#c62828" stroke="#FFFFFF" stroke-width="2"/>
+        <text x="400" y="136" text-anchor="middle" font-family="monospace" font-size="8" fill="#94A3B8">indicator-item</text>
+
+        <circle cx="460" cy="93" r="5" fill="#2e7d32"/>
+        <text x="472" y="97" font-family="monospace" font-size="8.5" fill="#64748B">status-success</text>
+        <circle cx="460" cy="117" r="5" fill="#ca8a04"/>
+        <text x="472" y="121" font-family="monospace" font-size="8.5" fill="#64748B">status-warning</text>
+        <circle cx="460" cy="141" r="5" fill="#c62828"/>
+        <text x="472" y="145" font-family="monospace" font-size="8.5" fill="#64748B">status-error</text>
+      </g>
+
+      <!-- Modal & Dropdown -->
+      <g transform="translate(828,1931)">
+        <rect x="0" y="0" width="712" height="215" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+        <text x="20" y="28" font-size="15" font-weight="700" fill="#0F172A">Modal &amp; Dropdown</text>
+        <text x="20" y="47" font-family="monospace" font-size="9" fill="#64748B">.modal · .modal-box · .modal-action · .modal-backdrop · .dropdown · .dropdown-content · .menu</text>
+        <line x1="20" y1="58" x2="692" y2="58" stroke="#F1F5F9"/>
+
+        <rect x="20" y="68" width="330" height="130" rx="8" fill="#F1F5F9"/>
+        <rect x="40" y="78" width="290" height="110" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+        <text x="56" y="102" font-size="11" font-weight="700" fill="#0F172A">Delete recording?</text>
+        <rect x="56" y="112" width="230" height="6" rx="3" fill="#E2E8F0"/>
+        <rect x="56" y="124" width="180" height="6" rx="3" fill="#E2E8F0"/>
+        <rect x="182" y="154" width="60" height="22" rx="5" fill="#F8FAFC"/>
+        <text x="212" y="169" text-anchor="middle" font-size="8.5" font-weight="700" fill="#334155">Cancel</text>
+        <rect x="250" y="154" width="64" height="22" rx="5" fill="#c62828"/>
+        <text x="282" y="169" text-anchor="middle" font-size="8.5" font-weight="700" fill="#FFFFFF">Delete</text>
+        <text x="185" y="196" text-anchor="middle" font-family="monospace" font-size="8" fill="#94A3B8">modal-box · modal-action</text>
+
+        <rect x="380" y="72" width="150" height="30" rx="7" fill="#FFFFFF" stroke="#CBD5E1"/>
+        <text x="396" y="92" font-size="9" font-weight="700" fill="#334155">Options</text>
+        <polyline points="504,84 510,90 516,84" fill="none" stroke="#64748B" stroke-width="1.5"/>
+        <rect x="380" y="106" width="170" height="104" rx="8" fill="#FFFFFF" stroke="#E2E8F0"/>
+        <rect x="388" y="114" width="154" height="20" rx="4" fill="#F8FAFC"/>
+        <text x="400" y="127" font-size="8.5" fill="#0F172A">Rename</text>
+        <text x="400" y="151" font-size="8.5" fill="#475569">Download</text>
+        <line x1="388" y1="164" x2="542" y2="164" stroke="#E2E8F0"/>
+        <text x="400" y="183" font-size="8.5" fill="#c62828">Delete</text>
+        <text x="465" y="202" text-anchor="middle" font-family="monospace" font-size="8" fill="#94A3B8">dropdown-content · menu</text>
+      </g>
+
+      <!-- Toast, Tooltip & Kbd -->
+      <g transform="translate(100,2162)">
+        <rect x="0" y="0" width="712" height="215" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+        <text x="20" y="28" font-size="15" font-weight="700" fill="#0F172A">Toast · Tooltip · Kbd</text>
+        <text x="20" y="47" font-family="monospace" font-size="9" fill="#64748B">.toast · .toast-end · .alert · .tooltip · .tooltip-primary · .kbd</text>
+        <line x1="20" y1="58" x2="692" y2="58" stroke="#F1F5F9"/>
+
+        <rect x="20" y="68" width="92" height="24" rx="6" fill="#0F172A"/>
+        <text x="66" y="84" text-anchor="middle" font-size="8" font-weight="700" fill="#FFFFFF">tooltip</text>
+        <polygon points="56,92 64,92 60,98" fill="#0F172A"/>
+        <rect x="20" y="100" width="110" height="30" rx="6" fill="#E2E8F0"/>
+        <text x="75" y="119" text-anchor="middle" font-size="8.5" font-weight="700" fill="#334155">Hover me</text>
+
+        <rect x="146" y="68" width="92" height="24" rx="6" fill="#3b82f6"/>
+        <text x="192" y="84" text-anchor="middle" font-size="8" font-weight="700" fill="#FFFFFF">saved!</text>
+        <polygon points="182,92 190,92 186,98" fill="#3b82f6"/>
+        <rect x="146" y="100" width="110" height="30" rx="6" fill="#EEF2FF" stroke="#C7D2FE"/>
+        <text x="201" y="119" text-anchor="middle" font-size="8.5" font-weight="700" fill="#4338CA">Primary</text>
+
+        <text x="300" y="84" font-family="monospace" font-size="8.5" fill="#94A3B8">kbd</text>
+        <rect x="300" y="92" width="44" height="28" rx="5" fill="#FFFFFF" stroke="#CBD5E1"/>
+        <text x="322" y="110" text-anchor="middle" font-size="9" font-weight="700" fill="#334155">Ctrl</text>
+        <rect x="352" y="92" width="50" height="28" rx="5" fill="#FFFFFF" stroke="#CBD5E1"/>
+        <text x="377" y="110" text-anchor="middle" font-size="9" font-weight="700" fill="#334155">Shift</text>
+        <rect x="410" y="92" width="28" height="28" rx="5" fill="#FFFFFF" stroke="#CBD5E1"/>
+        <text x="424" y="110" text-anchor="middle" font-size="9" font-weight="700" fill="#334155">R</text>
+
+        <rect x="480" y="68" width="212" height="40" rx="8" fill="#D1FAE5" stroke="#A7F3D0"/>
+        <circle cx="500" cy="88" r="8" fill="#2e7d32"/>
+        <path d="M496 88 l3 3 l6 -7" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+        <text x="516" y="92" font-size="9" font-weight="700" fill="#047857">Recording saved</text>
+        <text x="586" y="126" text-anchor="middle" font-family="monospace" font-size="8" fill="#94A3B8">toast · toast-end</text>
+        <text x="20" y="158" font-size="8.5" fill="#94A3B8">toast-end · toast-top · tooltip-open · kbd-sm</text>
+      </g>
+
+      <!-- Steps & Timeline -->
+      <g transform="translate(828,2162)">
+        <rect x="0" y="0" width="712" height="215" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+        <text x="20" y="28" font-size="15" font-weight="700" fill="#0F172A">Steps &amp; Timeline</text>
+        <text x="20" y="47" font-family="monospace" font-size="9" fill="#64748B">.steps · .step · .step-success · .step-primary · .timeline · .timeline-start · .timeline-box</text>
+        <line x1="20" y1="58" x2="692" y2="58" stroke="#F1F5F9"/>
+
+        <line x1="50" y1="90" x2="180" y2="90" stroke="#2e7d32" stroke-width="2"/>
+        <line x1="180" y1="90" x2="310" y2="90" stroke="#E2E8F0" stroke-width="2"/>
+        <circle cx="50" cy="90" r="14" fill="#2e7d32"/>
+        <path d="M44 90 l4 4 l8 -8" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+        <circle cx="180" cy="90" r="14" fill="#3b82f6"/>
+        <text x="180" y="94" text-anchor="middle" font-size="9" font-weight="700" fill="#FFFFFF">2</text>
+        <circle cx="310" cy="90" r="14" fill="#E2E8F0"/>
+        <text x="310" y="94" text-anchor="middle" font-size="9" font-weight="700" fill="#64748B">3</text>
+        <text x="50" y="122" text-anchor="middle" font-size="8.5" fill="#334155">Choose</text>
+        <text x="180" y="122" text-anchor="middle" font-size="8.5" fill="#334155">Record</text>
+        <text x="310" y="122" text-anchor="middle" font-size="8.5" fill="#334155">Export</text>
+        <text x="180" y="158" text-anchor="middle" font-family="monospace" font-size="8" fill="#94A3B8">steps · step-success · step-primary</text>
+
+        <line x1="420" y1="76" x2="420" y2="200" stroke="#E2E8F0" stroke-width="2"/>
+        <circle cx="420" cy="90" r="5" fill="#2e7d32"/>
+        <rect x="436" y="76" width="230" height="30" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+        <text x="448" y="95" font-size="8.5" fill="#334155">09:00 · Recording started</text>
+        <circle cx="420" cy="140" r="5" fill="#ca8a04"/>
+        <rect x="436" y="126" width="230" height="30" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+        <text x="448" y="145" font-size="8.5" fill="#334155">09:12 · Paused</text>
+        <circle cx="420" cy="190" r="5" fill="#3b82f6"/>
+        <rect x="436" y="176" width="230" height="30" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+        <text x="448" y="195" font-size="8.5" fill="#334155">09:20 · Exported MP4</text>
+        <text x="676" y="70" text-anchor="end" font-family="monospace" font-size="8" fill="#94A3B8">timeline · timeline-box</text>
+      </g>
+
+      <!-- Table & Stats -->
+      <g transform="translate(100,2393)">
+        <rect x="0" y="0" width="712" height="215" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+        <text x="20" y="28" font-size="15" font-weight="700" fill="#0F172A">Table &amp; Stats</text>
+        <text x="20" y="47" font-family="monospace" font-size="9" fill="#64748B">.table · .table-zebra · .table-pin-rows · .stats · .stat · .stat-value · .stat-desc</text>
+        <line x1="20" y1="58" x2="692" y2="58" stroke="#F1F5F9"/>
+
+        <rect x="20" y="70" width="360" height="126" rx="8" fill="#FFFFFF" stroke="#E2E8F0"/>
+        <rect x="20" y="70" width="360" height="26" rx="8" fill="#F1F5F9"/>
+        <text x="32" y="87" font-size="8.5" font-weight="700" fill="#334155">Name</text>
+        <text x="210" y="87" font-size="8.5" font-weight="700" fill="#334155">Size</text>
+        <text x="290" y="87" font-size="8.5" font-weight="700" fill="#334155">Action</text>
+        <text x="32" y="113" font-size="8.5" fill="#334155">recording-01.mp4</text>
+        <text x="210" y="113" font-size="8.5" fill="#64748B">12 MB</text>
+        <text x="290" y="113" font-size="8.5" font-weight="700" fill="#3b82f6">Open</text>
+        <rect x="20" y="122" width="360" height="28" fill="#F8FAFC"/>
+        <text x="32" y="141" font-size="8.5" fill="#334155">gif-clip.gif</text>
+        <text x="210" y="141" font-size="8.5" fill="#64748B">3 MB</text>
+        <text x="290" y="141" font-size="8.5" font-weight="700" fill="#3b82f6">Open</text>
+        <text x="32" y="169" font-size="8.5" fill="#334155">meeting.mp4</text>
+        <text x="210" y="169" font-size="8.5" fill="#64748B">48 MB</text>
+        <text x="290" y="169" font-size="8.5" font-weight="700" fill="#3b82f6">Open</text>
+        <line x1="20" y1="150" x2="380" y2="150" stroke="#E2E8F0"/>
+
+        <rect x="400" y="70" width="292" height="126" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+        <text x="420" y="94" font-size="8.5" fill="#64748B">Recording time</text>
+        <text x="420" y="126" font-size="24" font-weight="700" fill="#0F172A">12:48</text>
+        <text x="420" y="146" font-size="8.5" fill="#2e7d32">+8% this week</text>
+        <line x1="420" y1="160" x2="672" y2="160" stroke="#E2E8F0"/>
+        <text x="420" y="180" font-family="monospace" font-size="8" fill="#94A3B8">stats · stat-value · stat-desc</text>
+      </g>
+
+      <!-- Link, Divider & Footer -->
+      <g transform="translate(828,2393)">
+        <rect x="0" y="0" width="712" height="215" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+        <text x="20" y="28" font-size="15" font-weight="700" fill="#0F172A">Link · Divider · Footer</text>
+        <text x="20" y="47" font-family="monospace" font-size="9" fill="#64748B">.link · .link-primary · .link-hover · .divider · .footer · .footer-title</text>
+        <line x1="20" y1="58" x2="692" y2="58" stroke="#F1F5F9"/>
+
+        <text x="20" y="82" font-size="9" font-weight="700" fill="#3b82f6">Documentation</text>
+        <line x1="20" y1="85" x2="85" y2="85" stroke="#3b82f6"/>
+        <text x="120" y="82" font-size="9" fill="#475569">Privacy</text>
+        <text x="190" y="82" font-size="9" fill="#475569">Terms</text>
+
+        <line x1="20" y1="112" x2="300" y2="112" stroke="#E2E8F0"/>
+        <text x="312" y="116" font-size="9" fill="#64748B">or</text>
+        <line x1="330" y1="112" x2="692" y2="112" stroke="#E2E8F0"/>
+
+        <text x="20" y="142" font-size="10" font-weight="700" fill="#0F172A">Product</text>
+        <text x="20" y="162" font-size="9" fill="#64748B">Features</text>
+        <text x="20" y="180" font-size="9" fill="#64748B">Recorder</text>
+        <text x="200" y="142" font-size="10" font-weight="700" fill="#0F172A">Resources</text>
+        <text x="200" y="162" font-size="9" fill="#64748B">Install</text>
+        <text x="200" y="180" font-size="9" fill="#64748B">FAQ</text>
+        <text x="380" y="142" font-size="10" font-weight="700" fill="#0F172A">Legal</text>
+        <text x="380" y="162" font-size="9" fill="#64748B">Privacy</text>
+        <text x="380" y="180" font-size="9" fill="#64748B">Terms</text>
+        <text x="676" y="196" text-anchor="end" font-family="monospace" font-size="8" fill="#94A3B8">footer · footer-title</text>
+      </g>
     </g>
 
-    <!-- ==================== PAGE 03 · SCREEN RECORDER APP ==================== -->
-    <text x="3360" y="62" font-size="14" font-weight="700" fill="#475569">03 · Screen Recorder App</text>
-    <g transform="translate(3320,50)">
-      <rect x="40" y="40" width="1600" height="1260" rx="24" fill="#F8FAFC" stroke="#E2E8F0"/>
-
-      <text x="100" y="112" font-size="38" font-weight="700" fill="#0F172A">Screen Recorder App</text>
-      <text x="100" y="144" font-size="16" fill="#64748B">The in-browser recording interface</text>
-      <line x1="100" y1="165" x2="1580" y2="165" stroke="#E2E8F0"/>
-
-      <!-- App window -->
-      <rect x="100" y="200" width="1480" height="1040" rx="20" fill="#FFFFFF" stroke="#E2E8F0"/>
-      <line x1="100" y1="272" x2="1580" y2="272" stroke="#E2E8F0"/>
-
-      <!-- App top bar -->
-      <rect x="124" y="218" width="32" height="32" rx="9" fill="#4F46E5"/>
-      <circle cx="140" cy="234" r="7" fill="#FFFFFF"/>
-      <text x="168" y="240" font-size="16" font-weight="700" fill="#0F172A">Screen Recorder</text>
-
-      <rect x="1060" y="220" width="150" height="28" rx="14" fill="#D1FAE5"/>
-      <circle cx="1078" cy="234" r="4" fill="#10B981"/>
-      <text x="1090" y="239" font-size="12" font-weight="700" fill="#047857">Offline ready</text>
-
-      <circle cx="1328" cy="234" r="13" stroke="#94A3B8" stroke-width="2" fill="none"/>
-      <circle cx="1328" cy="234" r="4" fill="#94A3B8"/>
-
-      <circle cx="1378" cy="234" r="13" stroke="#94A3B8" stroke-width="2" fill="none"/>
-      <text x="1378" y="239" text-anchor="middle" font-size="13" font-weight="700" fill="#64748B">?</text>
-
-      <!-- Language selector -->
-      <rect x="1438" y="218" width="58" height="32" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
-      <text x="1467" y="239" text-anchor="middle" font-size="12" font-weight="700" fill="#475569">EN</text>
-
-      <!-- Theme toggle -->
-      <rect x="1508" y="218" width="48" height="32" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
-      <circle cx="1532" cy="234" r="8" fill="#475569"/>
-      <circle cx="1536" cy="230" r="7" fill="#FFFFFF"/>
-
-      <!-- Preview -->
-      <rect x="124" y="296" width="980" height="672" rx="16" fill="#0F172A"/>
-
-      <rect x="156" y="328" width="916" height="608" rx="12" fill="#1E293B"/>
-      <rect x="156" y="328" width="916" height="40" rx="12" fill="#334155"/>
-      <rect x="156" y="348" width="916" height="20" fill="#334155"/>
-      <circle cx="180" cy="348" r="4" fill="#64748B"/>
-      <circle cx="200" cy="348" r="4" fill="#64748B"/>
-      <circle cx="220" cy="348" r="4" fill="#64748B"/>
-      <rect x="250" y="338" width="480" height="20" rx="10" fill="#1E293B"/>
-      <text x="266" y="352" font-size="10" fill="#94A3B8">screen-recorder.app</text>
-
-      <circle cx="1020" cy="348" r="6" fill="#F43F5E"/>
-      <text x="1034" y="352" font-size="11" font-weight="700" fill="#F43F5E">REC</text>
-
-      <!-- Fake page content -->
-      <rect x="180" y="388" width="200" height="524" rx="8" fill="#172033"/>
-      <circle cx="204" cy="416" r="10" fill="#4F46E5"/>
-      <rect x="224" y="410" width="100" height="10" rx="5" fill="#334155"/>
-      <rect x="196" y="450" width="168" height="10" rx="5" fill="#4F46E5"/>
-      <rect x="196" y="474" width="140" height="10" rx="5" fill="#334155"/>
-      <rect x="196" y="498" width="160" height="10" rx="5" fill="#334155"/>
-      <rect x="196" y="522" width="120" height="10" rx="5" fill="#334155"/>
-      <rect x="196" y="546" width="150" height="10" rx="5" fill="#334155"/>
-
-      <rect x="404" y="396" width="360" height="16" rx="8" fill="#64748B"/>
-      <rect x="404" y="426" width="620" height="10" rx="5" fill="#334155"/>
-      <rect x="404" y="446" width="560" height="10" rx="5" fill="#334155"/>
-      <rect x="404" y="466" width="590" height="10" rx="5" fill="#334155"/>
-
-      <rect x="404" y="500" width="620" height="200" rx="10" fill="#172033"/>
-      <rect x="424" y="520" width="280" height="12" rx="6" fill="#4F46E5"/>
-      <rect x="424" y="548" width="560" height="10" rx="5" fill="#334155"/>
-      <rect x="424" y="570" width="520" height="10" rx="5" fill="#334155"/>
-      <rect x="424" y="592" width="540" height="10" rx="5" fill="#334155"/>
-      <rect x="424" y="628" width="120" height="44" rx="8" fill="#4F46E5"/>
-      <rect x="560" y="628" width="120" height="44" rx="8" fill="#334155"/>
-
-      <rect x="404" y="724" width="300" height="160" rx="10" fill="#172033"/>
-      <rect x="724" y="724" width="300" height="160" rx="10" fill="#172033"/>
-
-      <!-- Floating recording badges -->
-      <rect x="148" y="884" width="196" height="44" rx="22" fill="#0F172A" stroke="#334155"/>
-      <circle cx="172" cy="906" r="6" fill="#F43F5E"/>
-      <text x="188" y="911" font-size="14" font-weight="700" fill="#FFFFFF">12:48</text>
-
-      <rect x="360" y="884" width="170" height="44" rx="22" fill="#FFFFFF"/>
-      <circle cx="384" cy="906" r="6" fill="#F59E0B"/>
-      <text x="400" y="911" font-size="13" font-weight="700" fill="#334155">Paused</text>
-
-      <!-- Right panel -->
-      <rect x="1124" y="296" width="432" height="672" rx="16" fill="#F8FAFC" stroke="#E2E8F0"/>
-      <text x="1152" y="336" font-size="18" font-weight="700" fill="#0F172A">Recording setup</text>
-
-      <text x="1152" y="376" font-size="11" font-weight="700" fill="#64748B">SOURCE</text>
-
-      <rect x="1152" y="388" width="117" height="64" rx="10" fill="#EEF2FF" stroke="#6366F1"/>
-      <rect x="1198" y="402" width="26" height="18" rx="3" stroke="#4338CA" stroke-width="2" fill="none"/>
-      <line x1="1205" y1="424" x2="1217" y2="424" stroke="#4338CA" stroke-width="2"/>
-      <text x="1210" y="442" text-anchor="middle" font-size="12" font-weight="700" fill="#4338CA">Screen</text>
-
-      <rect x="1281" y="388" width="117" height="64" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
-      <rect x="1327" y="402" width="26" height="20" rx="3" stroke="#64748B" stroke-width="2" fill="none"/>
-      <line x1="1327" y1="410" x2="1353" y2="410" stroke="#64748B" stroke-width="2"/>
-      <text x="1339" y="442" text-anchor="middle" font-size="12" fill="#475569">Window</text>
-
-      <rect x="1410" y="388" width="117" height="64" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
-      <rect x="1456" y="404" width="26" height="18" rx="3" stroke="#64748B" stroke-width="2" fill="none"/>
-      <line x1="1456" y1="410" x2="1482" y2="410" stroke="#64748B" stroke-width="2"/>
-      <text x="1468" y="442" text-anchor="middle" font-size="12" fill="#475569">Tab</text>
-
-      <text x="1152" y="492" font-size="11" font-weight="700" fill="#64748B">FORMAT</text>
-      <rect x="1152" y="504" width="180" height="52" rx="10" fill="#EEF2FF" stroke="#6366F1"/>
-      <text x="1172" y="536" font-size="14" font-weight="700" fill="#4338CA">MP4</text>
-      <rect x="1348" y="504" width="180" height="52" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
-      <text x="1368" y="536" font-size="14" font-weight="700" fill="#475569">GIF</text>
-
-      <text x="1152" y="604" font-size="14" fill="#334155">Microphone</text>
-      <rect x="1460" y="586" width="52" height="28" rx="14" fill="#10B981"/>
-      <circle cx="1498" cy="600" r="11" fill="#FFFFFF"/>
-
-      <text x="1152" y="648" font-size="14" fill="#334155">System audio</text>
-      <rect x="1460" y="630" width="52" height="28" rx="14" fill="#CBD5E1"/>
-      <circle cx="1474" cy="644" r="11" fill="#FFFFFF"/>
-
-      <line x1="1152" y1="684" x2="1528" y2="684" stroke="#E2E8F0"/>
-
-      <text x="1152" y="724" font-size="12" fill="#64748B">ELAPSED TIME</text>
-      <text x="1152" y="766" font-size="34" font-weight="700" fill="#0F172A">12:48</text>
-      <text x="1528" y="724" text-anchor="end" font-size="12" fill="#64748B">60 FPS</text>
-      <text x="1528" y="746" text-anchor="end" font-size="13" fill="#334155">1080p</text>
-
-      <rect x="1152" y="796" width="376" height="54" rx="12" fill="#4F46E5"/>
-      <polygon points="1176,815 1176,833 1190,824" fill="#FFFFFF"/>
-      <text x="1204" y="830" font-size="15" font-weight="700" fill="#FFFFFF">Resume recording</text>
-
-      <rect x="1152" y="866" width="182" height="50" rx="10" fill="#FFFFFF" stroke="#CBD5E1"/>
-      <text x="1243" y="897" text-anchor="middle" font-size="14" font-weight="700" fill="#334155">Stop &amp; save</text>
-
-      <rect x="1346" y="866" width="182" height="50" rx="10" fill="#FFE4E6"/>
-      <text x="1437" y="897" text-anchor="middle" font-size="14" font-weight="700" fill="#BE123C">Cancel</text>
-
-      <!-- Timeline / export strip -->
-      <rect x="124" y="992" width="1432" height="224" rx="16" fill="#F8FAFC" stroke="#E2E8F0"/>
-      <text x="156" y="1030" font-size="15" font-weight="700" fill="#0F172A">Recording timeline</text>
-      <text x="1524" y="1030" text-anchor="end" font-size="12" fill="#64748B">Auto-saved locally</text>
-
-      <rect x="156" y="1052" width="1368" height="12" rx="6" fill="#E2E8F0"/>
-      <rect x="156" y="1052" width="700" height="12" rx="6" fill="#6366F1"/>
-      <circle cx="856" cy="1058" r="9" fill="#4F46E5" stroke="#FFFFFF" stroke-width="2"/>
-
-      <text x="156" y="1086" font-size="11" fill="#64748B">00:00</text>
-      <text x="856" y="1086" text-anchor="middle" font-size="11" font-weight="700" fill="#4338CA">12:48</text>
-      <text x="1524" y="1086" text-anchor="end" font-size="11" fill="#64748B">24:00</text>
-
-      <line x1="156" y1="1106" x2="1524" y2="1106" stroke="#E2E8F0"/>
-
-      <text x="156" y="1142" font-size="14" font-weight="700" fill="#0F172A">Your recording never leaves this device</text>
-      <text x="156" y="1164" font-size="12" fill="#64748B">Export when you are ready — no uploads, no accounts.</text>
-
-      <rect x="1180" y="1128" width="160" height="52" rx="10" fill="#4F46E5"/>
-      <text x="1260" y="1160" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">Save MP4</text>
-
-      <rect x="1354" y="1128" width="170" height="52" rx="10" fill="#FFFFFF" stroke="#CBD5E1"/>
-      <text x="1439" y="1160" text-anchor="middle" font-size="14" font-weight="700" fill="#334155">Save GIF</text>
-    </g>
-
+    <!-- script-hook: to-png ./apps/next-record-app/app -->
     <!-- ==================== PAGE 02 · LANDING PAGE ==================== -->
     <text x="1700" y="62" font-size="14" font-weight="700" fill="#475569">02 · Landing Page</text>
     <g transform="translate(1660,50)">
       <rect x="40" y="40" width="1600" height="2640" rx="24" fill="#F8FAFC" stroke="#E2E8F0"/>
 
       <!-- Navigation -->
-      <rect x="100" y="68" width="38" height="38" rx="11" fill="#4F46E5"/>
+      <rect x="100" y="68" width="38" height="38" rx="11" fill="#3b82f6"/>
       <circle cx="119" cy="87" r="8" fill="#FFFFFF"/>
       <text x="150" y="94" font-size="18" font-weight="700" fill="#0F172A">Screen Recorder</text>
       <text x="990" y="93" font-size="14" fill="#475569">Features</text>
       <text x="1095" y="93" font-size="14" fill="#475569">How it works</text>
       <text x="1235" y="93" font-size="14" fill="#475569">FAQ</text>
-      <rect x="1320" y="65" width="180" height="44" rx="10" fill="#4F46E5"/>
+      <rect x="1320" y="65" width="180" height="44" rx="10" fill="#3b82f6"/>
       <text x="1410" y="93" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">Install app</text>
 
       <!-- Hero -->
       <rect x="100" y="188" width="214" height="34" rx="17" fill="#EEF2FF"/>
-      <circle cx="120" cy="205" r="4" fill="#10B981"/>
+      <circle cx="120" cy="205" r="4" fill="#2e7d32"/>
       <text x="134" y="210" font-size="13" font-weight="700" fill="#4338CA">Works 100% offline</text>
 
       <text x="100" y="292" font-size="46" font-weight="700" fill="#0F172A">Record your screen.</text>
@@ -428,7 +779,7 @@
       <text x="100" y="420" font-size="17" fill="#475569">recordings private, on your device. Unlimited recording</text>
       <text x="100" y="446" font-size="17" fill="#475569">time, pause when needed, and export as MP4 or GIF.</text>
 
-      <rect x="100" y="482" width="198" height="54" rx="12" fill="#4F46E5"/>
+      <rect x="100" y="482" width="198" height="54" rx="12" fill="#3b82f6"/>
       <text x="199" y="515" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">Start recording</text>
 
       <rect x="316" y="482" width="198" height="54" rx="12" fill="#FFFFFF" stroke="#CBD5E1"/>
@@ -454,18 +805,18 @@
       <rect x="872" y="300" width="150" height="170" rx="8" fill="#172033"/>
       <rect x="888" y="316" width="118" height="10" rx="5" fill="#334155"/>
       <rect x="888" y="338" width="118" height="10" rx="5" fill="#334155"/>
-      <rect x="888" y="360" width="118" height="10" rx="5" fill="#4F46E5"/>
+      <rect x="888" y="360" width="118" height="10" rx="5" fill="#3b82f6"/>
       <rect x="888" y="382" width="118" height="10" rx="5" fill="#334155"/>
 
       <rect x="1042" y="302" width="300" height="14" rx="7" fill="#64748B"/>
       <rect x="1042" y="328" width="410" height="9" rx="4" fill="#334155"/>
       <rect x="1042" y="348" width="380" height="9" rx="4" fill="#334155"/>
       <rect x="1042" y="368" width="360" height="9" rx="4" fill="#334155"/>
-      <rect x="1042" y="392" width="190" height="60" rx="8" fill="#4F46E5"/>
-      <rect x="1248" y="392" width="204" height="60" rx="8" fill="#10B981"/>
+      <rect x="1042" y="392" width="190" height="60" rx="8" fill="#3b82f6"/>
+      <rect x="1248" y="392" width="204" height="60" rx="8" fill="#2e7d32"/>
 
       <rect x="930" y="448" width="480" height="48" rx="24" fill="#FFFFFF" stroke="#E2E8F0"/>
-      <circle cx="960" cy="472" r="8" fill="#F43F5E"/>
+      <circle cx="960" cy="472" r="8" fill="#c62828"/>
       <text x="982" y="477" font-size="14" fill="#334155">Recording paused</text>
       <text x="1356" y="477" font-size="14" font-weight="700" fill="#0F172A">12:48</text>
 
@@ -589,6 +940,171 @@
       <text x="1380" y="2564" font-size="13" font-weight="700" fill="#0F172A">Legal</text>
       <text x="1380" y="2588" font-size="13" fill="#64748B">Privacy</text>
       <text x="1380" y="2610" font-size="13" fill="#64748B">Terms</text>
+    </g>
+
+    <!-- script-hook: to-png ./apps/next-record-app/app/recorder -->
+    <!-- ==================== PAGE 03 · SCREEN RECORDER APP ==================== -->
+    <text x="3360" y="62" font-size="14" font-weight="700" fill="#475569">03 · Screen Recorder App</text>
+    <g transform="translate(3320,50)">
+      <rect x="40" y="40" width="1600" height="1260" rx="24" fill="#F8FAFC" stroke="#E2E8F0"/>
+
+      <text x="100" y="112" font-size="38" font-weight="700" fill="#0F172A">Screen Recorder App</text>
+      <text x="100" y="144" font-size="16" fill="#64748B">The in-browser recording interface</text>
+      <line x1="100" y1="165" x2="1580" y2="165" stroke="#E2E8F0"/>
+
+      <!-- App window -->
+      <rect x="100" y="200" width="1480" height="1040" rx="20" fill="#FFFFFF" stroke="#E2E8F0"/>
+      <line x1="100" y1="272" x2="1580" y2="272" stroke="#E2E8F0"/>
+
+      <!-- App top bar -->
+      <rect x="124" y="218" width="32" height="32" rx="9" fill="#3b82f6"/>
+      <circle cx="140" cy="234" r="7" fill="#FFFFFF"/>
+      <text x="168" y="240" font-size="16" font-weight="700" fill="#0F172A">Screen Recorder</text>
+
+      <rect x="1060" y="220" width="150" height="28" rx="14" fill="#D1FAE5"/>
+      <circle cx="1078" cy="234" r="4" fill="#2e7d32"/>
+      <text x="1090" y="239" font-size="12" font-weight="700" fill="#047857">Offline ready</text>
+
+      <circle cx="1328" cy="234" r="13" stroke="#94A3B8" stroke-width="2" fill="none"/>
+      <circle cx="1328" cy="234" r="4" fill="#94A3B8"/>
+
+      <circle cx="1378" cy="234" r="13" stroke="#94A3B8" stroke-width="2" fill="none"/>
+      <text x="1378" y="239" text-anchor="middle" font-size="13" font-weight="700" fill="#64748B">?</text>
+
+      <!-- Language selector -->
+      <rect x="1438" y="218" width="58" height="32" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+      <text x="1467" y="239" text-anchor="middle" font-size="12" font-weight="700" fill="#475569">EN</text>
+
+      <!-- Theme toggle -->
+      <rect x="1508" y="218" width="48" height="32" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+      <circle cx="1532" cy="234" r="8" fill="#475569"/>
+      <circle cx="1536" cy="230" r="7" fill="#FFFFFF"/>
+
+      <!-- Preview -->
+      <rect x="124" y="296" width="980" height="672" rx="16" fill="#0F172A"/>
+
+      <rect x="156" y="328" width="916" height="608" rx="12" fill="#1E293B"/>
+      <rect x="156" y="328" width="916" height="40" rx="12" fill="#334155"/>
+      <rect x="156" y="348" width="916" height="20" fill="#334155"/>
+      <circle cx="180" cy="348" r="4" fill="#64748B"/>
+      <circle cx="200" cy="348" r="4" fill="#64748B"/>
+      <circle cx="220" cy="348" r="4" fill="#64748B"/>
+      <rect x="250" y="338" width="480" height="20" rx="10" fill="#1E293B"/>
+      <text x="266" y="352" font-size="10" fill="#94A3B8">screen-recorder.app</text>
+
+      <circle cx="1020" cy="348" r="6" fill="#c62828"/>
+      <text x="1034" y="352" font-size="11" font-weight="700" fill="#c62828">REC</text>
+
+      <!-- Fake page content -->
+      <rect x="180" y="388" width="200" height="524" rx="8" fill="#172033"/>
+      <circle cx="204" cy="416" r="10" fill="#3b82f6"/>
+      <rect x="224" y="410" width="100" height="10" rx="5" fill="#334155"/>
+      <rect x="196" y="450" width="168" height="10" rx="5" fill="#3b82f6"/>
+      <rect x="196" y="474" width="140" height="10" rx="5" fill="#334155"/>
+      <rect x="196" y="498" width="160" height="10" rx="5" fill="#334155"/>
+      <rect x="196" y="522" width="120" height="10" rx="5" fill="#334155"/>
+      <rect x="196" y="546" width="150" height="10" rx="5" fill="#334155"/>
+
+      <rect x="404" y="396" width="360" height="16" rx="8" fill="#64748B"/>
+      <rect x="404" y="426" width="620" height="10" rx="5" fill="#334155"/>
+      <rect x="404" y="446" width="560" height="10" rx="5" fill="#334155"/>
+      <rect x="404" y="466" width="590" height="10" rx="5" fill="#334155"/>
+
+      <rect x="404" y="500" width="620" height="200" rx="10" fill="#172033"/>
+      <rect x="424" y="520" width="280" height="12" rx="6" fill="#3b82f6"/>
+      <rect x="424" y="548" width="560" height="10" rx="5" fill="#334155"/>
+      <rect x="424" y="570" width="520" height="10" rx="5" fill="#334155"/>
+      <rect x="424" y="592" width="540" height="10" rx="5" fill="#334155"/>
+      <rect x="424" y="628" width="120" height="44" rx="8" fill="#3b82f6"/>
+      <rect x="560" y="628" width="120" height="44" rx="8" fill="#334155"/>
+
+      <rect x="404" y="724" width="300" height="160" rx="10" fill="#172033"/>
+      <rect x="724" y="724" width="300" height="160" rx="10" fill="#172033"/>
+
+      <!-- Floating recording badges -->
+      <rect x="148" y="884" width="196" height="44" rx="22" fill="#0F172A" stroke="#334155"/>
+      <circle cx="172" cy="906" r="6" fill="#c62828"/>
+      <text x="188" y="911" font-size="14" font-weight="700" fill="#FFFFFF">12:48</text>
+
+      <rect x="360" y="884" width="170" height="44" rx="22" fill="#FFFFFF"/>
+      <circle cx="384" cy="906" r="6" fill="#ca8a04"/>
+      <text x="400" y="911" font-size="13" font-weight="700" fill="#334155">Paused</text>
+
+      <!-- Right panel -->
+      <rect x="1124" y="296" width="432" height="672" rx="16" fill="#F8FAFC" stroke="#E2E8F0"/>
+      <text x="1152" y="336" font-size="18" font-weight="700" fill="#0F172A">Recording setup</text>
+
+      <text x="1152" y="376" font-size="11" font-weight="700" fill="#64748B">SOURCE</text>
+
+      <rect x="1152" y="388" width="117" height="64" rx="10" fill="#EEF2FF" stroke="#3b82f6"/>
+      <rect x="1198" y="402" width="26" height="18" rx="3" stroke="#4338CA" stroke-width="2" fill="none"/>
+      <line x1="1205" y1="424" x2="1217" y2="424" stroke="#4338CA" stroke-width="2"/>
+      <text x="1210" y="442" text-anchor="middle" font-size="12" font-weight="700" fill="#4338CA">Screen</text>
+
+      <rect x="1281" y="388" width="117" height="64" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+      <rect x="1327" y="402" width="26" height="20" rx="3" stroke="#64748B" stroke-width="2" fill="none"/>
+      <line x1="1327" y1="410" x2="1353" y2="410" stroke="#64748B" stroke-width="2"/>
+      <text x="1339" y="442" text-anchor="middle" font-size="12" fill="#475569">Window</text>
+
+      <rect x="1410" y="388" width="117" height="64" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+      <rect x="1456" y="404" width="26" height="18" rx="3" stroke="#64748B" stroke-width="2" fill="none"/>
+      <line x1="1456" y1="410" x2="1482" y2="410" stroke="#64748B" stroke-width="2"/>
+      <text x="1468" y="442" text-anchor="middle" font-size="12" fill="#475569">Tab</text>
+
+      <text x="1152" y="492" font-size="11" font-weight="700" fill="#64748B">FORMAT</text>
+      <rect x="1152" y="504" width="180" height="52" rx="10" fill="#EEF2FF" stroke="#3b82f6"/>
+      <text x="1172" y="536" font-size="14" font-weight="700" fill="#4338CA">MP4</text>
+      <rect x="1348" y="504" width="180" height="52" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+      <text x="1368" y="536" font-size="14" font-weight="700" fill="#475569">GIF</text>
+
+      <text x="1152" y="604" font-size="14" fill="#334155">Microphone</text>
+      <rect x="1460" y="586" width="52" height="28" rx="14" fill="#2e7d32"/>
+      <circle cx="1498" cy="600" r="11" fill="#FFFFFF"/>
+
+      <text x="1152" y="648" font-size="14" fill="#334155">System audio</text>
+      <rect x="1460" y="630" width="52" height="28" rx="14" fill="#CBD5E1"/>
+      <circle cx="1474" cy="644" r="11" fill="#FFFFFF"/>
+
+      <line x1="1152" y1="684" x2="1528" y2="684" stroke="#E2E8F0"/>
+
+      <text x="1152" y="724" font-size="12" fill="#64748B">ELAPSED TIME</text>
+      <text x="1152" y="766" font-size="34" font-weight="700" fill="#0F172A">12:48</text>
+      <text x="1528" y="724" text-anchor="end" font-size="12" fill="#64748B">60 FPS</text>
+      <text x="1528" y="746" text-anchor="end" font-size="13" fill="#334155">1080p</text>
+
+      <rect x="1152" y="796" width="376" height="54" rx="12" fill="#3b82f6"/>
+      <polygon points="1176,815 1176,833 1190,824" fill="#FFFFFF"/>
+      <text x="1204" y="830" font-size="15" font-weight="700" fill="#FFFFFF">Resume recording</text>
+
+      <rect x="1152" y="866" width="182" height="50" rx="10" fill="#FFFFFF" stroke="#CBD5E1"/>
+      <text x="1243" y="897" text-anchor="middle" font-size="14" font-weight="700" fill="#334155">Stop &amp; save</text>
+
+      <rect x="1346" y="866" width="182" height="50" rx="10" fill="#FFE4E6"/>
+      <text x="1437" y="897" text-anchor="middle" font-size="14" font-weight="700" fill="#BE123C">Cancel</text>
+
+      <!-- Timeline / export strip -->
+      <rect x="124" y="992" width="1432" height="224" rx="16" fill="#F8FAFC" stroke="#E2E8F0"/>
+      <text x="156" y="1030" font-size="15" font-weight="700" fill="#0F172A">Recording timeline</text>
+      <text x="1524" y="1030" text-anchor="end" font-size="12" fill="#64748B">Auto-saved locally</text>
+
+      <rect x="156" y="1052" width="1368" height="12" rx="6" fill="#E2E8F0"/>
+      <rect x="156" y="1052" width="700" height="12" rx="6" fill="#3b82f6"/>
+      <circle cx="856" cy="1058" r="9" fill="#3b82f6" stroke="#FFFFFF" stroke-width="2"/>
+
+      <text x="156" y="1086" font-size="11" fill="#64748B">00:00</text>
+      <text x="856" y="1086" text-anchor="middle" font-size="11" font-weight="700" fill="#4338CA">12:48</text>
+      <text x="1524" y="1086" text-anchor="end" font-size="11" fill="#64748B">24:00</text>
+
+      <line x1="156" y1="1106" x2="1524" y2="1106" stroke="#E2E8F0"/>
+
+      <text x="156" y="1142" font-size="14" font-weight="700" fill="#0F172A">Your recording never leaves this device</text>
+      <text x="156" y="1164" font-size="12" fill="#64748B">Export when you are ready — no uploads, no accounts.</text>
+
+      <rect x="1180" y="1128" width="160" height="52" rx="10" fill="#3b82f6"/>
+      <text x="1260" y="1160" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">Save MP4</text>
+
+      <rect x="1354" y="1128" width="170" height="52" rx="10" fill="#FFFFFF" stroke="#CBD5E1"/>
+      <text x="1439" y="1160" text-anchor="middle" font-size="14" font-weight="700" fill="#334155">Save GIF</text>
     </g>
 
   </g>

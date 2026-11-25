@@ -9,7 +9,8 @@
     "dev": "turbo run dev",
     "build": "turbo run build",
     "lint": "turbo run lint",
-    "test": "turbo run test"
+    "test": "turbo run test",
+    "design:png": "node scripts/scripts.design-to-png.mjs"
   },
   "dependencies": {
     "turbo": "^2.8.13"

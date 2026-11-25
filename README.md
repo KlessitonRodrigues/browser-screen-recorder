@@ -12,3 +12,7 @@
 
 - React
 - TailwindCSS
+
+### Design PNGs
+
+`npm run design:png` reads `design.svg` and renders every `<!-- script-hook: to-png <path> -->` page to `<path>`, combining it with the design system page.

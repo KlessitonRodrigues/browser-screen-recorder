@@ -7,54 +7,31 @@
 @source "../";
 
 :root {
-  /* Colors */
-  --color-main: #3b82f6;
-  --color-main-bg: #1e40af;
-  --color-main-text: #ffffff;
-  --color-bg1: #ffffff;
-  --color-bg2: #fafafa;
-  --color-bg3: #f5f5f5;
-  --color-bg4: #e5e7eb;
-  --color-fg1: #1f2937;
-  --color-fg2: #374151;
-  --color-fg3: #4b5563;
-  --color-fg4: #6b7280;
-  --color-default-yellow: #ca8a04;
-  --color-default-red: #c62828;
-  --color-default-green: #2e7d32;
-  --color-default-gray: #9ca3af;
-  --color-default-blue: #1565c0;
-  --color-default-white: #f9fafb;
-  --color-default-black: #1f2937;
-  --color-opacity-black: #0006;
-  --color-default-border: #d1d5db;
-  --color-transparent-bg: #ffffff99;
-  --skeleton-base: #e5e7eb;
-  --skeleton-shimmer: #f3f4f6;
-
   /* Daisy theme */
   --size-field: 0.2rem;
-  --color-base-100: var(--color-bg1);
-  --color-base-200: var(--color-bg3);
-  --color-base-300: var(--color-bg4);
-  --color-base-content: var(--color-fg1);
-  --color-primary: var(--color-main);
-  --color-primary-content: var(--color-main-text);
-  --color-secondary: var(--color-default-blue);
-  --color-secondary-content: var(--color-default-white);
-  --color-accent: var(--color-bg1);
-  --color-accent-content: var(--color-fg1);
-  --color-neutral: var(--color-bg1);
-  --color-neutral-content: var(--color-fg1);
-  --color-info: var(--color-default-blue);
-  --color-info-content: var(--color-default-white);
-  --color-success: var(--color-default-green);
-  --color-success-content: var(--color-default-white);
-  --color-warning: var(--color-default-yellow);
-  --color-warning-content: var(--color-default-white);
-  --color-error: var(--color-default-red);
-  --color-error-content: var(--color-default-white);
-  --tab-bg: var(--color-bg2);
+  --color-base-100: #ffffff;
+  --color-base-200: #f5f5f5;
+  --color-base-300: #e5e7eb;
+  --color-base-content: #1f2937;
+  --color-primary: #3b82f6;
+  --color-primary-content: #ffffff;
+  --color-secondary: #1565c0;
+  --color-secondary-content: #f9fafb;
+  --color-accent: #ffffff;
+  --color-accent-content: #1f2937;
+  --color-neutral: #ffffff;
+  --color-neutral-content: #1f2937;
+  --color-info: #1565c0;
+  --color-info-content: #f9fafb;
+  --color-success: #2e7d32;
+  --color-success-content: #f9fafb;
+  --color-warning: #ca8a04;
+  --color-warning-content: #f9fafb;
+  --color-error: #c62828;
+  --color-error-content: #f9fafb;
+  --tab-bg: #fafafa;
+  --skeleton-base: #e5e7eb;
+  --skeleton-shimmer: #f3f4f6;
 
   /* Font Families */
   --font-sans: Rubik, sans-serif;
@@ -86,7 +63,7 @@
 }
 
 * {
-  scrollbar-color: var(--color-default-gray) var(--color-bg4);
+  scrollbar-color: var(--color-base-content) var(--color-neutral);
   scroll-behavior: smooth;
 }
 
@@ -98,34 +75,39 @@
 
 body {
   min-height: 100vh;
-  background-color: var(--color-bg4);
-  color: var(--color-fg4);
+  background-color: var(--color-neutral);
+  color: var(--color-base-content);
   transition:
     background-color 0.3s ease,
     color 0.3s ease;
 }
 
 body.dark {
-  --color-bg1: #000000;
-  --color-bg2: #1d2125;
-  --color-bg3: #22272b;
-  --color-bg4: #2c333a;
-  --color-fg1: #f9fafb;
-  --color-fg2: #f3f4f6;
-  --color-fg3: #e5e7eb;
-  --color-fg4: #d1d5db;
-  --color-opacity-black: #0006;
-  --color-default-border: #595959;
-  --color-transparent-bg: #00000099;
+  /* Daisy theme */
+  --color-base-100: #000000;
+  --color-base-200: #22272b;
+  --color-base-300: #2c333a;
+  --color-base-content: #f9fafb;
+  --color-primary: #3b82f6;
+  --color-primary-content: #ffffff;
+  --color-secondary: #1565c0;
+  --color-secondary-content: #f9fafb;
+  --color-accent: #000000;
+  --color-accent-content: #f9fafb;
+  --color-neutral: #000000;
+  --color-neutral-content: #f9fafb;
+  --color-info: #1565c0;
+  --color-info-content: #f9fafb;
+  --color-success: #2e7d32;
+  --color-success-content: #f9fafb;
+  --color-warning: #ca8a04;
+  --color-warning-content: #f9fafb;
+  --color-error: #c62828;
+  --color-error-content: #f9fafb;
+  --color-transparent: #00000099;
   --skeleton-base: #4b5563;
   --skeleton-shimmer: #6b7280;
-
-  /* Daisy theme */
-  --color-base-100: var(--color-bg1);
-  --color-base-200: var(--color-bg3);
-  --color-base-300: var(--color-bg4);
-  --color-base-content: var(--color-fg1);
-  --tab-bg: var(--color-bg2);
+  --tab-bg: #1d2125;
 }
 
 input.hide-caret,
@@ -156,109 +138,99 @@ textarea.hide-caret {
 }
 
 .text-main {
-  color: var(--color-main);
+  color: var(--color-primary);
 }
 
 /* [&>span]:text-main */
 
 .text-fg1 {
-  color: var(--color-fg1);
+  color: var(--color-base-content);
 }
 .text-fg2 {
-  color: var(--color-fg2);
+  color: var(--color-base-content);
 }
 .text-fg3 {
-  color: var(--color-fg3);
+  color: var(--color-base-content);
 }
 .text-fg4 {
-  color: var(--color-fg4);
+  color: var(--color-base-content);
 }
 .text-yellow {
-  color: var(--color-default-yellow);
+  color: var(--color-warning);
 }
 .text-red {
-  color: var(--color-default-red);
+  color: var(--color-error);
 }
 .text-green {
-  color: var(--color-default-green);
+  color: var(--color-success);
 }
 .text-gray {
-  color: var(--color-default-gray);
+  color: var(--color-base-content);
 }
 .text-blue {
-  color: var(--color-default-blue);
+  color: var(--color-primary);
 }
 .text-white {
-  color: var(--color-default-white);
+  color: var(--color-neutral-content);
 }
 .text-black {
-  color: var(--color-default-black);
+  color: var(--color-base-content);
 }
 .text-dual-tone span {
-  color: var(--color-main);
+  color: var(--color-primary);
 }
 
 .bg-main {
-  background-color: var(--color-main-bg);
+  background-color: var(--color-primary);
 }
 .bg-bg1 {
-  background-color: var(--color-bg1);
+  background-color: var(--color-base-100);
 }
 .bg-bg2 {
-  background-color: var(--color-bg2);
+  background-color: var(--color-base-200);
 }
 .bg-bg3 {
-  background-color: var(--color-bg3);
+  background-color: var(--color-base-300);
 }
 .bg-bg4 {
-  background-color: var(--color-bg4);
+  background-color: var(--color-neutral);
 }
 .bg-bg1-transparent {
-  background-color: var(--color-transparent-bg);
+  background-color: var(--color-base-100);
 }
 .bg-yellow {
-  background-color: var(--color-default-yellow);
+  background-color: var(--color-warning);
 }
 .bg-red {
-  background-color: var(--color-default-red);
+  background-color: var(--color-error);
 }
 .bg-green {
-  background-color: var(--color-default-green);
+  background-color: var(--color-success);
 }
 .bg-gray {
-  background-color: var(--color-default-gray);
+  background-color: var(--color-neutral);
 }
 .bg-blue {
-  background-color: var(--color-default-blue);
+  background-color: var(--color-primary);
 }
 .bg-white {
-  background-color: var(--color-default-white);
+  background-color: var(--color-neutral-content);
 }
 .bg-black {
-  background-color: var(--color-default-black);
+  background-color: var(--color-base-content);
 }
 
 .hover\:bg-bg1:hover {
-  background-color: var(--color-bg1);
+  background-color: var(--color-base-100);
 }
 .hover\:bg-bg2:hover {
-  background-color: var(--color-bg2);
+  background-color: var(--color-base-200);
 }
 .hover\:bg-bg3:hover {
-  background-color: var(--color-bg3);
+  background-color: var(--color-base-300);
 }
 .hover\:bg-bg4:hover {
-  background-color: var(--color-bg4);
-}
-
-.border {
-  border-color: var(--color-default-border);
-}
-.border-b {
-  border-bottom-color: var(--color-default-border);
-}
-.border-2 {
-  border-color: var(--color-default-border);
+  background-color: var(--color-neutral);
 }
 
 .shadow-xs {
@@ -290,7 +262,7 @@ textarea.hide-caret {
   content: '';
   flex: 1;
   margin: 0 2em;
-  border-bottom: 2px solid var(--color-default-border);
+  border-bottom: 2px solid var(--color-base-content);
 }
 
 /* Animations */
@@ -378,9 +350,9 @@ textarea.hide-caret {
   width: 2.5rem;
   height: 40%;
   border-radius: 4rem 0 0 4rem;
-  border-left: 12px solid var(--color-default-border);
-  border-top: 12px solid var(--color-default-border);
-  border-bottom: 12px solid var(--color-default-border);
+  border-left: 12px solid var(--color-base-content);
+  border-top: 12px solid var(--color-base-content);
+  border-bottom: 12px solid var(--color-base-content);
 }
 
 .line-bottom-right::before {
@@ -391,9 +363,9 @@ textarea.hide-caret {
   width: 2.5rem;
   height: 40%;
   border-radius: 0 4rem 4rem 0;
-  border-right: 12px solid var(--color-default-border);
-  border-top: 12px solid var(--color-default-border);
-  border-bottom: 12px solid var(--color-default-border);
+  border-right: 12px solid var(--color-base-content);
+  border-top: 12px solid var(--color-base-content);
+  border-bottom: 12px solid var(--color-base-content);
 }
 
 .line-bottom-hover::after {
@@ -403,7 +375,7 @@ textarea.hide-caret {
   bottom: -0.4rem;
   width: 100%;
   height: 3px;
-  background-color: var(--color-main);
+  background-color: var(--color-primary);
   transform: scaleX(0);
   transform-origin: left;
   transition: transform 0.3s ease;
@@ -422,7 +394,7 @@ textarea.hide-caret {
   width: 8rem;
   height: 8rem;
   border-radius: 2rem;
-  border: 1.2rem solid var(--color-default-border);
+  border: 1.2rem solid var(--color-base-content);
 }
 
 .square-back-shadow::after {
@@ -433,5 +405,5 @@ textarea.hide-caret {
   right: -1rem;
   width: 100%;
   height: 100%;
-  background-color: var(--color-bg4);
+  background-color: var(--color-neutral);
 }

@@ -1,5 +1,5 @@
 {
-  "name": "@apps/nextjs-recorder-app",
+  "name": "@apps/next-record-app",
   "version": "0.1.0",
   "private": true,
   "type": "module",
@@ -25,6 +25,7 @@
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19",
     "axios": "^1.13.5",
+    "daisyui": "^5.8.2",
     "eslint": "^10.0.0",
     "eslint-config-next": "16.1.6",
     "glob": "^13.0.6",

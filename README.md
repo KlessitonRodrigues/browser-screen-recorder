@@ -7,7 +7,7 @@ Record your screen in the browser, pause and resume anytime, then export as MP4 
 - **Works 100% offline** — no internet, no uploads; the recording never leaves your device
 - **Install as a web app** — add it to your home screen and launch it like a native app
 - **Unlimited recording time** — record as long as you need, with no watermarks
-- **Save as MP4 or GIF** — export high-quality video or lightweight looping clips
+- **Save as MP4 or WEBM** — export high-quality video or web-native clips
 - **Pause and resume** — stop when needed and continue later without starting over
 - **Private by design** — microphone + system audio, 1080p @ 60 FPS, fully client-side
 

@@ -361,7 +361,7 @@
         <polyline points="292,146 300,154 308,146" fill="none" stroke="#4338CA" stroke-width="1.5"/>
         <text x="20" y="178" font-size="9" fill="#c62828">Audio device · select-error</text>
         <rect x="20" y="184" width="300" height="30" rx="7" fill="#FFFFFF" stroke="#c62828"/>
-        <text x="32" y="203" font-size="9.5" fill="#c62828">No device found</text>
+        <text x="32" y="224" font-size="9.5" fill="#c62828">No device found</text>
 
         <text x="360" y="78" font-size="9" fill="#64748B">Upload preset</text>
         <rect x="360" y="84" width="332" height="34" rx="7" fill="#FFFFFF" stroke="#E2E8F0"/>

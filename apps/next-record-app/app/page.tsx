@@ -66,8 +66,8 @@ const LandingPage = () => {
               <div className="w-full h-full bg-neutral-900 rounded-lg flex flex-col relative overflow-hidden">
                 <div className="flex-1" />
                 <div className="bg-base-300 px-4 py-2 flex items-center justify-between text-xs opacity-70">
-                  <span>Recording paused</span>
-                  <span>12:48</span>
+                  <span className="badge badge-sm badge-ghost">Recording paused</span>
+                  <span className="font-mono">12:48</span>
                 </div>
               </div>
             </div>
@@ -183,15 +183,15 @@ const LandingPage = () => {
             <h3 className="text-2xl font-bold">MP4</h3>
             <p className="opacity-70 leading-relaxed">High-quality video for presentations, tutorials and sharing.</p>
           </div>
-            <div className="card bg-base-200 border border-base-300 p-10 rounded-3xl space-y-6 text-center">
-              <div className="w-16 h-16 bg-success/10 text-success rounded-2xl flex items-center justify-center mx-auto">
-                <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
-                </svg>
-              </div>
-              <h3 className="text-2xl font-bold">GIF</h3>
-              <p className="opacity-70 leading-relaxed">Short, looping clips perfect for messages and documentation.</p>
+          <div className="card bg-base-200 border border-base-300 p-10 rounded-3xl space-y-6 text-center">
+            <div className="w-16 h-16 bg-success/10 text-success rounded-2xl flex items-center justify-center mx-auto">
+              <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+              </svg>
             </div>
+            <h3 className="text-2xl font-bold">GIF</h3>
+            <p className="opacity-70 leading-relaxed">Short, looping clips perfect for messages and documentation.</p>
+          </div>
         </div>
       </section>
 

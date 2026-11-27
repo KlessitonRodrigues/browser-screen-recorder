@@ -1,5 +1,5 @@
-import { readdir, readFile } from 'node:fs/promises';
-import { dirname, join, resolve, parse } from 'node:path';
+import { readFile, readdir } from 'node:fs/promises';
+import { dirname, join, parse, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
 
@@ -23,9 +23,7 @@ const main = async () => {
     const outputPath = join(ROOT, `${name}.png`);
 
     const svg = await readFile(inputPath, 'utf8');
-    await sharp(Buffer.from(svg), { density: DENSITY })
-      .png()
-      .toFile(outputPath);
+    await sharp(Buffer.from(svg), { density: DENSITY }).png().toFile(outputPath);
 
     console.log(`created ${outputPath.replace(`${ROOT}/`, '')}`);
     converted++;

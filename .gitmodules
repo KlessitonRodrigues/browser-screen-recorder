@@ -1,3 +1,6 @@
 [submodule "services/aws-nextjs-static-deploy"]
 	path = services/aws-nextjs-static-deploy
 	url = https://github.com/KlessitonRodrigues/aws-nextjs-static-deploy.git
+[submodule "services/daisy-ui-storybook"]
+	path = services/daisy-ui-storybook
+	url = git@github.com:KlessitonRodrigues/daisy-ui-components.git

@@ -1,8 +1,7 @@
+import '@services/daisy-ui-storybook/global.css';
 import type { Metadata } from 'next';
 import { Inter } from 'next/font/google';
 import { PropsWithChildren } from 'react';
-
-import './global.css';
 
 const inter = Inter({ weight: ['500'] });
 

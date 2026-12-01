@@ -1,7 +1,7 @@
 'use client';
 
 import { recordingFormats } from '@/src/hooks/hooks.use.screen.recording';
-import { RECORDER_SETUP_ITEMS } from '@/constants/recorder';
+import { Button, Column, Icons, Paper, Row, Switch, Text } from '@services/daisy-ui-storybook';
 
 interface SetupPanelProps {
   microphone: boolean;
@@ -26,53 +26,38 @@ export const SetupPanel = ({
   canDownload,
   downloadRecording,
 }: SetupPanelProps) => (
-  <aside className="flex flex-col rounded-xl border border-base-300 bg-base-200/60 p-5">
-    <h2 className="text-base font-bold">Recording setup</h2>
+  <Paper className="flex flex-col rounded-xl border border-base-300 bg-base-200/60 p-5">
+    <Text bold children="Recording setup" />
 
-    <div className="mt-4 space-y-3">
-      <div className="flex items-center justify-between">
-        <span className="text-sm text-base-content/70">Microphone</span>
-        <input
-          type="checkbox"
-          className="toggle toggle-sm toggle-success"
-          checked={microphone}
-          onChange={event => setMicrophone(event.target.checked)}
-        />
-      </div>
-      <div className="flex items-center justify-between">
-        <span className="text-sm text-base-content/70">System audio</span>
-        <input
-          type="checkbox"
-          className="toggle toggle-sm toggle-success"
-          checked={systemAudio}
-          onChange={event => setSystemAudio(event.target.checked)}
-        />
-      </div>
-      {RECORDER_SETUP_ITEMS.map(item => (
-        <div key={item.label} className="flex items-center justify-between">
-          <span className="text-sm text-base-content/70">{item.label}</span>
-          <span className="text-sm font-semibold">{item.value}</span>
-        </div>
-      ))}
-      <div className="flex items-center justify-between">
-        <span className="text-sm text-base-content/70">Estimated size</span>
-        <span className="text-sm font-semibold">{estimatedSizeFormatted}</span>
-      </div>
-    </div>
+    <Column gap={3} className="mt-4">
+      <Row flexX="between">
+        <Text size="sm" opacity="70" children="Microphone" />
+        <Switch label="" checked={microphone} onChange={val => setMicrophone(val)} />
+      </Row>
+      <Row flexX="between">
+        <Text size="sm" opacity="70" children="System audio" />
+        <Switch label="" checked={systemAudio} onChange={val => setSystemAudio(val)} />
+      </Row>
+      <Row flexX="between">
+        <Text size="sm" opacity="70" children="Estimated size" />
+        <Text size="sm" bold children={estimatedSizeFormatted} />
+      </Row>
+    </Column>
 
     <div className="my-4 border-t border-base-300" />
 
-    <p className="text-[11px] font-semibold uppercase tracking-wider text-base-content/40">
-      Format
-    </p>
+    <Text
+      children="Format"
+      className="text-[11px] font-semibold uppercase tracking-wider text-base-content/40"
+    />
 
-    <div className="mt-2 space-y-1">
+    <Column gap={1} className="mt-2" flexX="between">
       {recordingFormats.map(option => (
         <label
           key={option.value}
           className="flex cursor-pointer items-center justify-between rounded-lg px-1 py-1.5"
         >
-          <span className="flex items-center gap-2.5">
+          <Row gap={2.5} className="flex items-center w-fit">
             <input
               type="radio"
               name="format"
@@ -81,37 +66,26 @@ export const SetupPanel = ({
               checked={format === option.value}
               onChange={() => setFormat(option.value)}
             />
-            <span className="text-sm font-medium">{option.value}</span>
-          </span>
-          <span className="text-[11px] text-base-content/50">{option.description}</span>
+            <Text size="sm" children={option.value} />
+          </Row>
+          <Text size="xs" opacity="50" children={option.description} />
         </label>
       ))}
-    </div>
+    </Column>
 
-    <p className="mt-6 text-center text-[11px] text-base-content/40">
-      Auto-saved on this device
-    </p>
-
-    <button
-      type="button"
-      onClick={downloadRecording}
-      disabled={!canDownload}
-      className="btn btn-primary mt-2 h-12 min-h-0 w-full gap-2 rounded-xl text-sm font-semibold"
-    >
-      <svg
-        className="h-4 w-4"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth={2}
-        viewBox="0 0 24 24"
+    <Column gap={0}>
+      <Text
+        children="Auto-saved on this device"
+        className="mt-6 text-center text-[11px] text-base-content/40"
+      />
+      <Button
+        onClick={downloadRecording}
+        disabled={!canDownload}
+        className="btn btn-primary mt-2 h-12 min-h-0 w-full gap-2 rounded-xl text-sm font-semibold"
       >
-        <path
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14"
-        />
-      </svg>
-      Download
-    </button>
-  </aside>
+        <Icons iconType="download" iconSize="1rem" />
+        Download
+      </Button>
+    </Column>
+  </Paper>
 );

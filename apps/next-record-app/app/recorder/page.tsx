@@ -7,8 +7,10 @@ import { useLanguage } from '@/src/hooks/hooks.use.language';
 import { useScreenRecording } from '@/src/hooks/hooks.use.screen.recording';
 import { useTheme } from '@/src/hooks/hooks.use.theme';
 import { Alert, Column, If, Page, Paper, Row, Text } from '@services/daisy-ui-storybook';
+import { useTranslation } from 'react-i18next';
 
 const App = () => {
+  const { t } = useTranslation();
   const {
     startRecording,
     stopRecording,
@@ -85,7 +87,7 @@ const App = () => {
               />
 
               <Text
-                children="Your recording never leaves this device — export when you are ready."
+                children={t('recorder_footnote')}
                 className="text-center text-[13px] text-base-content/50"
               />
             </>

@@ -2,10 +2,12 @@
 
 import { useCallback, useEffect, useState } from 'react';
 
+import i18n from '../config/config.i18n';
+
 export type languageOption = 'en' | 'pt';
 
 const STORAGE_KEY = 'language';
-const DEFAULT_LANGUAGE: languageOption = 'en';
+const DEFAULT_LANGUAGE: languageOption = 'pt';
 
 const isLanguageOption = (value: string | null): value is languageOption =>
   value === 'en' || value === 'pt';
@@ -22,7 +24,9 @@ export const useLanguage = () => {
   const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
-    setLanguage(getStoredLanguage());
+    const stored = getStoredLanguage();
+    setLanguage(stored);
+    i18n.changeLanguage(stored);
     setMounted(true);
   }, []);
 
@@ -31,6 +35,7 @@ export const useLanguage = () => {
 
     window.localStorage.setItem(STORAGE_KEY, language);
     document.documentElement.lang = language;
+    i18n.changeLanguage(language);
   }, [language, mounted]);
 
   const toggleLanguage = useCallback(() => {

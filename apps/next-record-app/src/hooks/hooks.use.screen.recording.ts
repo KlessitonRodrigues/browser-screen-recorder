@@ -2,6 +2,7 @@
 
 import type { Dispatch, RefObject, SetStateAction } from 'react';
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { useTranslation } from 'react-i18next';
 
 export type recordingStatus = 'idle' | 'recording' | 'paused' | 'finished';
 export type recordingFormat = 'MP4' | 'WEBM';
@@ -70,6 +71,7 @@ const getMimeType = (format: recordingFormat): string => {
 export const useScreenRecording = ({
   onRecordingComplete,
 }: UseScreenRecordingOptions = {}): UseScreenRecording => {
+  const { t } = useTranslation();
   const [status, setStatus] = useState<recordingStatus>('idle');
   const [elapsedTime, setElapsedTime] = useState(0);
   const [videoBlob, setVideoBlob] = useState<Blob | null>(null);
@@ -242,34 +244,33 @@ export const useScreenRecording = ({
 
     const link = document.createElement('a');
     link.href = previewUrl;
-    
+
     const now = new Date();
     const date = now.getDate().toString().padStart(2, '0');
     const month = (now.getMonth() + 1).toString().padStart(2, '0');
     const hours = now.getHours().toString().padStart(2, '0');
     const minutes = now.getMinutes().toString().padStart(2, '0');
-    
+
     const timestamp = `D${date}-${month}-T${hours}-${minutes}`;
     const extension = format.toLowerCase();
-    
+
     link.download = `recording-${timestamp}.${extension}`;
     document.body.appendChild(link);
     link.click();
     link.remove();
   }, [previewUrl, format]);
 
-  const estimatedBytes =
-    recordedBytes || Math.round((elapsedTime * VIDEO_BITS_PER_SECOND) / 8);
+  const estimatedBytes = recordedBytes || Math.round((elapsedTime * VIDEO_BITS_PER_SECOND) / 8);
   const estimatedSizeFormatted = formatFileSize(estimatedBytes);
 
   const primaryLabel =
     status === 'recording'
-      ? 'Pause'
+      ? t('recorder_pause')
       : status === 'paused'
-        ? 'Resume'
+        ? t('recorder_resume')
         : status === 'finished'
-          ? 'Record again'
-          : 'Start';
+          ? t('recorder_record_again')
+          : t('recorder_start');
 
   return {
     startRecording,

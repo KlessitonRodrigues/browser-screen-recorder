@@ -1,0 +1,9 @@
+:root {
+  --color-primary: #8e24aa;
+  --color-secondary: #4a148c;
+}
+
+body.dark {
+  --color-primary: #8e24aa;
+  --color-secondary: #4a148c;
+}

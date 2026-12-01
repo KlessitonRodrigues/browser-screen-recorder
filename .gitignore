@@ -4,8 +4,11 @@ out/
 cdk.out/
 dist/
 coverage/
+.next/
+.turbo/
 
 # Files
 *.log
 *.env
-
+**/design/*.png
+**/source/*.png

@@ -3,6 +3,8 @@ import type { Metadata } from 'next';
 import { Inter } from 'next/font/google';
 import { PropsWithChildren } from 'react';
 
+import './theme.css';
+
 const inter = Inter({ weight: ['500'] });
 
 export const metadata: Metadata = {};

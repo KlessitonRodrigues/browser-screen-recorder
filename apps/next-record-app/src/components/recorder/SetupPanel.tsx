@@ -1,7 +1,15 @@
 'use client';
 
-import { recordingFormats } from '@/src/hooks/hooks.use.screen.recording';
-import { Button, Column, Icons, Paper, Row, Switch, Text } from '@services/daisy-ui-storybook';
+import { recordingFormat, recordingFormats } from '@/src/hooks/hooks.use.screen.recording';
+import {
+  Column,
+  IconButton,
+  Paper,
+  Row,
+  Switch,
+  Text,
+  TitleIcon,
+} from '@services/daisy-ui-storybook';
 
 interface SetupPanelProps {
   microphone: boolean;
@@ -9,8 +17,8 @@ interface SetupPanelProps {
   systemAudio: boolean;
   setSystemAudio: (val: boolean) => void;
   estimatedSizeFormatted: string;
-  format: string;
-  setFormat: (val: any) => void;
+  format: recordingFormat;
+  setFormat: (val: recordingFormat) => void;
   canDownload: boolean;
   downloadRecording: () => void;
 }
@@ -27,7 +35,7 @@ export const SetupPanel = ({
   downloadRecording,
 }: SetupPanelProps) => (
   <Paper className="flex flex-col rounded-xl border border-base-300 bg-base-200/60 p-5">
-    <Text bold children="Recording setup" />
+    <TitleIcon title="Recording setup" icon="settings" />
 
     <Column gap={3} className="mt-4">
       <Row flexX="between">
@@ -53,22 +61,21 @@ export const SetupPanel = ({
 
     <Column gap={1} className="mt-2" flexX="between">
       {recordingFormats.map(option => (
-        <label
-          key={option.value}
-          className="flex cursor-pointer items-center justify-between rounded-lg px-1 py-1.5"
-        >
-          <Row gap={2} className="flex items-center w-fit">
-            <input
-              type="radio"
-              name="format"
-              value={option.value}
-              className="radio radio-sm radio-primary"
-              checked={format === option.value}
-              onChange={() => setFormat(option.value)}
-            />
-            <Text size="sm" children={option.value} />
+        <label key={option.value} className="cursor-pointer rounded-lg px-1 py-1.5">
+          <Row flexX="between">
+            <Row gap={2} className="w-fit">
+              <input
+                type="radio"
+                name="format"
+                value={option.value}
+                className="radio radio-sm radio-primary"
+                checked={format === option.value}
+                onChange={() => setFormat(option.value)}
+              />
+              <Text size="sm" children={option.value} />
+            </Row>
+            <Text size="xs" opacity="50" children={option.description} />
           </Row>
-          <Text size="xs" opacity="50" children={option.description} />
         </label>
       ))}
     </Column>
@@ -78,14 +85,16 @@ export const SetupPanel = ({
         children="Auto-saved on this device"
         className="mt-6 text-center text-[11px] text-base-content/40"
       />
-      <Button
+      <IconButton
+        iconType="download"
+        iconSize="1rem"
+        color="primary"
         onClick={downloadRecording}
         disabled={!canDownload}
-        className="btn btn-primary mt-2 h-12 min-h-0 w-full gap-2 rounded-xl text-sm font-semibold"
+        className="mt-2 h-12 min-h-0 w-full gap-2 rounded-xl text-sm font-semibold"
       >
-        <Icons iconType="download" iconSize="1rem" />
         Download
-      </Button>
+      </IconButton>
     </Column>
   </Paper>
 );

@@ -6,7 +6,7 @@ import { SetupPanel } from '@/src/components/recorder/SetupPanel';
 import { useLanguage } from '@/src/hooks/hooks.use.language';
 import { useScreenRecording } from '@/src/hooks/hooks.use.screen.recording';
 import { useTheme } from '@/src/hooks/hooks.use.theme';
-import { Alert, Column, Page, Paper, Row, Text } from '@services/daisy-ui-storybook';
+import { Alert, Column, If, Page, Paper, Row, Text } from '@services/daisy-ui-storybook';
 
 const App = () => {
   const {
@@ -49,7 +49,7 @@ const App = () => {
           className="p-5 md:p-6"
           children={
             <>
-              {error && <Alert>{error.message}</Alert>}
+              <If condition={!!error} true={<Alert>{error?.message}</Alert>} />
 
               <Row
                 flexY="stretch"

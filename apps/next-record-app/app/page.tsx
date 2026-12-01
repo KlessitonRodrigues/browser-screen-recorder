@@ -1,6 +1,7 @@
 'use client';
 
 import { useLanguage } from '@/src/hooks/hooks.use.language';
+import { usePwaInstall } from '@/src/hooks/hooks.use.pwa.install';
 import {
   Button,
   Card,
@@ -12,6 +13,7 @@ import {
   Text,
 } from '@services/daisy-ui-storybook';
 import Link from 'next/link';
+import { useRouter } from 'next/navigation';
 import { useTranslation } from 'react-i18next';
 
 type Feature = {
@@ -121,6 +123,17 @@ const footerColumns: FooterColumn[] = [
 const LandingPage = () => {
   const { t } = useTranslation();
   const { language, toggleLanguage } = useLanguage();
+  const { canInstall, install } = usePwaInstall();
+  const router = useRouter();
+
+  const handleInstall = () => {
+    if (!canInstall) {
+      router.push('/recorder');
+      return;
+    }
+
+    void install();
+  };
 
   return (
     <Page className="min-h-screen max-w-none gap-0 bg-base-100 pb-0 text-base-content">
@@ -153,11 +166,12 @@ const LandingPage = () => {
                 {language.toUpperCase()}
               </Button>
 
-              <Link href="/recorder">
-                <Button className="h-10 rounded-full border-none bg-primary-content px-6 text-sm font-semibold text-primary hover:bg-primary-content/90">
-                  {t('nav_install')}
-                </Button>
-              </Link>
+              <Button
+                onClick={handleInstall}
+                className="h-10 rounded-full border-none bg-primary-content px-6 text-sm font-semibold text-primary hover:bg-primary-content/90"
+              >
+                {t('nav_install')}
+              </Button>
             </Row>
           </nav>
 
@@ -193,7 +207,10 @@ const LandingPage = () => {
                     {t('hero_cta_primary')}
                   </Button>
                 </Link>
-                <Button className="h-14 rounded-xl border border-primary-content/60 bg-transparent px-8 text-base font-semibold text-primary-content hover:bg-primary-content/10">
+                <Button
+                  onClick={handleInstall}
+                  className="h-14 rounded-xl border border-primary-content/60 bg-transparent px-8 text-base font-semibold text-primary-content hover:bg-primary-content/10"
+                >
                   {t('hero_cta_secondary')}
                 </Button>
               </Row>

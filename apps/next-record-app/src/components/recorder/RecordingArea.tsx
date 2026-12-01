@@ -101,10 +101,20 @@ export const RecordingArea = ({
                       active={status === 'recording'}
                       swapEffect="flip"
                       offElement={
-                        <Text size="xs" bold color="white" children={t('recorder_rec')} />
+                        <Text
+                          size="xs"
+                          bold
+                          className="text-primary-content"
+                          children={t('recorder_rec')}
+                        />
                       }
                       onElement={
-                        <Text size="xs" bold color="white" children={t('recorder_paused')} />
+                        <Text
+                          size="xs"
+                          bold
+                          className="text-primary-content"
+                          children={t('recorder_paused')}
+                        />
                       }
                     />
                   </Row>
@@ -116,7 +126,11 @@ export const RecordingArea = ({
                 className="absolute bottom-4 left-4 w-auto rounded-full bg-black/50 px-3 py-1.5 backdrop-blur"
               >
                 <span className="h-2.5 w-2.5 rounded-full bg-error" />
-                <Text size="xs" color="white" children={elapsedTimeFormatted} />
+                <Text
+                  size="xs"
+                  className="text-primary-content"
+                  children={elapsedTimeFormatted}
+                />
               </Row>
             </>
           }

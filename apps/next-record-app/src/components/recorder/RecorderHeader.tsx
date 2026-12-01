@@ -32,7 +32,6 @@ export const RecorderHeader = ({
           onClick={toggleLanguage}
           className="flex h-8 w-16 items-center justify-center gap-1.5 rounded-lg border border-base-300 bg-base-100 text-xs font-semibold text-base-content/70 transition-colors hover:bg-base-200"
         >
-          <Icons iconType="globe" iconSize="1rem" />
           {language.toUpperCase()}
         </Button>
 

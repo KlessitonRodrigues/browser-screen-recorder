@@ -35,8 +35,8 @@ const App = () => {
   const { isDark, toggleTheme } = useTheme();
 
   return (
-    <Page>
-      <Paper className="mx-auto max-w-6xl overflow-hidden rounded-2xl border border-base-300 bg-base-100 shadow-sm">
+    <Page className="px-4 py-6">
+      <Paper className="mx-auto max-w-6xl space-y-0 overflow-hidden rounded-2xl border border-base-300 bg-base-100 p-0 shadow-sm">
         <RecorderHeader
           toggleLanguage={toggleLanguage}
           toggleTheme={toggleTheme}
@@ -52,7 +52,7 @@ const App = () => {
               {error && <Alert>{error.message}</Alert>}
 
               <Row
-                responsive="lg"
+                flexY="stretch"
                 gap={6}
                 className="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_340px]"
                 children={

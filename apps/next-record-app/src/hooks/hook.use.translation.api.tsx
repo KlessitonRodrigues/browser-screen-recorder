@@ -1,6 +1,6 @@
 'use client';
 
-import { errorToast } from '@apps/daisy-ui-storybook';
+import { errorToast } from '@services/daisy-ui-storybook';
 import { useMutation } from '@tanstack/react-query';
 import { useState } from 'react';
 

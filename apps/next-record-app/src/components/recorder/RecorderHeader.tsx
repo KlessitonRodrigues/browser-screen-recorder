@@ -23,7 +23,7 @@ export const RecorderHeader = ({
       <Text bold children="Screen Recorder" />
     </Row>
 
-    <Row gap={2} className="flex items-center">
+    <Row gap={2} flexX="end" className="flex items-center">
       <Button
         onClick={toggleLanguage}
         className="flex h-8 w-16 items-center justify-center gap-1.5 rounded-lg border border-base-300 bg-base-100 text-xs font-semibold text-base-content/70 transition-colors hover:bg-base-200"

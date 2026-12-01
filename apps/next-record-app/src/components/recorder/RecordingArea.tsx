@@ -54,7 +54,7 @@ export const RecordingArea = ({
               className="group absolute inset-0 flex items-center justify-center"
             >
               <span className="flex h-16 w-16 items-center justify-center rounded-full bg-primary ring-8 ring-primary/15 transition-transform group-hover:scale-105">
-                <Icons iconType="play" iconSize="1.75rem" className="ml-1 text-primary-content" />
+                <Icons iconType="play" iconSize="1.8rem" className="ml-1 text-primary-content" />
               </span>
             </button>
           )}
@@ -96,7 +96,7 @@ export const RecordingArea = ({
           onClick={stopRecording}
           className="btn btn-outline h-12 min-h-0 gap-2 rounded-xl border-base-300 px-4 text-sm font-medium"
         >
-          <Icons iconType="stop" iconSize="0.875rem" />
+          <Icons iconType="stop" iconSize="1rem" />
           Stop
         </Button>
       )}

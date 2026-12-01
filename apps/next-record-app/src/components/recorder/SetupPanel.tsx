@@ -57,7 +57,7 @@ export const SetupPanel = ({
           key={option.value}
           className="flex cursor-pointer items-center justify-between rounded-lg px-1 py-1.5"
         >
-          <Row gap={2.5} className="flex items-center w-fit">
+          <Row gap={2} className="flex items-center w-fit">
             <input
               type="radio"
               name="format"
@@ -73,7 +73,7 @@ export const SetupPanel = ({
       ))}
     </Column>
 
-    <Column gap={0}>
+    <Column gap={0} className="!mt-auto">
       <Text
         children="Auto-saved on this device"
         className="mt-6 text-center text-[11px] text-base-content/40"

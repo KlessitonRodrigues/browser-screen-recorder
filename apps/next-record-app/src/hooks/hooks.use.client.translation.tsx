@@ -1,4 +1,4 @@
-import { getDefaultLanguage } from '@apps/daisy-ui-storybook';
+import { getDefaultLanguage } from '@services/daisy-ui-storybook';
 
 import { dictinaries } from './hook.use.server.translation';
 

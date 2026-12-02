@@ -1,51 +1,92 @@
 ## General Instructons
 
+### Core Rules
+
+- Be concise, direct, and execution-focused.
+- Avoid unnecessary reasoning, explanations, and repetition.
+- Do not overanalyze simple tasks.
+- Prefer the simplest solution that satisfies the request.
+- Read the README.md file to understand the project scope.
+
+### Context Management
+
+- Read only files directly related to the task, never scan entire directories unnecessarily.
+- Avoid reading generated files, dependencies, binaries, and build outputs.
+- Use targeted searches instead of reading multiple files.
+- Preserve context by summarizing important decisions.
+- Short aswers to reduce token and context usage.
+
+### Execution
+
+- For simple tasks, implement immediately.
+- For complex tasks, create a short implementation plan.
+- Ask questions only when essential information is missing.
+- Split task into small steps, on changging multiple files, each file is a new step.
+- After finish all tasks, list changed files and ask to commit changes.
+
+### Project Understanding
+
+- Identify the framework, language, and conventions.
+- Check nearby implementations, follow existing architecture and coding patterns.
+- Reuse existing utilities, components, and dependencies.
+
+### Development Instructions
+
 - File convention: <parent_folder>.<file_name>.ts
-- Keep agents.md and readme.md to update on change project structure
 - Commit small changes using "feat/update/fix/refactor/remove: <short_description>"
-- Push commits is always manual
-- Use short answers to reduce token usage
+- When creating a new branch use **gh cli** to create a draft pull request.
 
-### NodeJS
+## Code Patterns
 
-- Use src/config for configuration
-- Use src/constants for variables
-- Use src/utils for utilitare code
-- Declare type on top of file
-- Only use typed return when needed
-- Function with more than 2 parameters use an object: sum = (params: sumParams) => {}
+### Javascript/Typescript
+
+```typescript
+type SumParams = {
+  a: number;
+  b: number;
+  c: number;
+};
+
+const sum = (a: number, b: number) => a + b;
+const largeSum = (numbers: SumParams) => numbers.a + numbers.b + numbers.c;
+```
 
 ### React
 
-- Use src/components/common for commom features
-- Use src/components/<products> for section related features
-- Use design/daisyui.png to check the page and components style
-- Use design/<page>-page.png to check page style
-- Use "yarn to-png" to update design png files
+```tsx
+import Card from "src/common/common.card";
 
-### AWS
+interface CurrencyCardProps {
+  total: string;
+}
 
-- Use src/lib/<s3> for aws resources
-- AWS resources names is on contants/resources.ts: { apiGateway: "${stackName}-api-gateway"}
+export const CurrencyCard = (props: CurrencyCardProps) => {
+  const { total } = props;
+  return <Card className="w-full lg:max-w-70">{total}</Card>;
+};
+```
 
-## Files
-
-<!-- Update with current file paths -->
+### Javascript/Typescript Structure
 
 ```
-.
-├── README.md                  # Project README (submodule instructions)
-├── AGENTS.md                  # This file
-├── design.svg                 # Design System
-├── scripts/
-│   └── scripts.design-to-png.mjs  # Renders hooked SVG pages to PNG with design system
-├── package.json               # Root package manifest
-├── tsconfig.json              # TypeScript configuration
-├── .prettierrc                # Prettier configuration
-├── .gitignore                 # Git ignore rules
-└── yarn.lock                  # Lockfile
+- readme.md                  # Project README (project description, instructions, etc.)
+ - src                        # Source code
+  - config                   # Configuration files
+  - constants                # Constants and variables
+  - utils                    # Utility functions
+  - components               # React components
+    - common                  # Common components
+    - <products>              # Product specific components
+  - aws                      # AWS resources
+   - lambdas                  # AWS Lambda functions
+- AGENTS.md                  # This file
+- package.json               # Root package manifest
+- tsconfig.json              # TypeScript configuration
+- .prettierrc                # Prettier configuration
+- .gitignore                 # Git ignore rules
+- yarn.lock                  # Lockfile
 ```
 
 ## Project Intructions
 
-<!-- add more instruction below -->
+<!-- Add important instructions here -->
